@@ -2,10 +2,10 @@
 "use strict";
 
 const ARTEN = {
+  alle: { label: "Verwarnungen insgesamt", wert: (w) => w[0] },
   fokus: { label: "Verwarnungen auf Geh- und Radwegen", wert: (w) => w[1] + w[2] + w[3] },
   gehweg: { label: "Verwarnungen auf Gehwegen", wert: (w) => w[1] },
   radweg: { label: "Verwarnungen auf Radwegen und gemeinsamen Geh- und Radwegen", wert: (w) => w[2] + w[3] },
-  alle: { label: "Verwarnungen insgesamt", wert: (w) => w[0] },
 };
 const fmt = new Intl.NumberFormat("de-DE");
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
@@ -15,7 +15,7 @@ const ramp = (t) => {
   return "rgb(" + BASE.map((b, i) => Math.round(b + (ROT[i] - b) * t)).join(",") + ")";
 };
 
-const state = { art: "fokus", jahr: null };
+const state = { art: "alle", jahr: null };
 let meta, teile, strassen, map, teileLayer, strassenLayer, markers = [];
 
 function readHash() {
