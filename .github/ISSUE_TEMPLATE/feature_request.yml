@@ -1,0 +1,18 @@
+name: Idee
+description: Neue Auswertung, Datenquelle oder Verbesserung
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Welche Frage soll damit beantwortet werden?
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Wie könnte das aussehen?
+  - type: textarea
+    id: sources
+    attributes:
+      label: Welche Daten braucht es?

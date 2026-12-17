@@ -1,0 +1,27 @@
+name: Fehler
+description: Falsche Zahlen, kaputte Grafik oder Fehler im Code
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Worum geht es?
+      options:
+        - Zahlen oder Daten
+        - Grafik, README oder Karte
+        - Code oder Pipeline
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: Was ist falsch?
+      description: Bei Zahlen bitte Jahr, Straße oder Stadtteil und Kategorie nennen.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Was hättest du erwartet?
+    validations:
+      required: true

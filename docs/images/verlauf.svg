@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="488" viewBox="0 0 800 488" role="img" aria-label="Verwarnungen je Jahr: Alle Verwarnungen 794.222; Auf Geh- und Radwegen 84.597">
+<rect x="0.5" y="0.5" width="799" height="487" rx="14" fill="#161B22" stroke="#30363D"/>
+<rect x="24" y="21" width="4" height="17" rx="2" fill="#E2001A"/>
+<text x="36.0" y="35.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="1.4">VERWARNUNGEN JE JAHR</text>
+<text x="776.0" y="35.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#9AA4B2" text-anchor="end" letter-spacing="1.1">STAND 29. APRIL 2026</text>
+<text x="24.0" y="76.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#9AA4B2" text-anchor="start" letter-spacing="1.1">ALLE VERWARNUNGEN</text>
+<text x="24.0" y="112.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#FFFFFF" text-anchor="start" letter-spacing="0.0">794.222</text>
+<text x="24.0" y="132.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#9AA4B2" text-anchor="start" letter-spacing="0.0">im Jahr 2025</text>
+<rect x="24" y="153" width="10" height="10" rx="2" fill="#E2001A"/>
+<text x="40.0" y="162.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#C9D1D9" text-anchor="start" letter-spacing="0.0">Geh- und Radwege</text>
+<rect x="24" y="171" width="10" height="10" rx="2" fill="#AEB7C2"/>
+<text x="40.0" y="180.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#C9D1D9" text-anchor="start" letter-spacing="0.0">Parkschein</text>
+<rect x="24" y="189" width="10" height="10" rx="2" fill="#C9D1D9"/>
+<text x="40.0" y="198.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#C9D1D9" text-anchor="start" letter-spacing="0.0">Haltverbot</text>
+<rect x="24" y="207" width="10" height="10" rx="2" fill="#6E7681"/>
+<text x="40.0" y="216.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#C9D1D9" text-anchor="start" letter-spacing="0.0">Übrige</text>
+<line x1="270" x2="776" y1="212.0" y2="212.0" stroke="#2A3038"/>
+<text x="262.0" y="216.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#6E7681" text-anchor="end" letter-spacing="0.0">0</text>
+<line x1="270" x2="776" y1="152.0" y2="152.0" stroke="#2A3038"/>
+<text x="262.0" y="156.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#6E7681" text-anchor="end" letter-spacing="0.0">600.000</text>
+<line x1="270" x2="776" y1="92.0" y2="92.0" stroke="#2A3038"/>
+<text x="262.0" y="96.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#6E7681" text-anchor="end" letter-spacing="0.0">1.200.000</text>
+<path d="M278.3,212.0V206.3Q278.3,204.3 280.3,204.3H305.7Q307.7,204.3 307.7,206.3V212.0Z" fill="#E2001A"/>
+<path d="M278.3,204.3V157.9Q278.3,157.9 278.3,157.9H307.7Q307.7,157.9 307.7,157.9V204.3Z" fill="#AEB7C2"/>
+<path d="M278.3,157.9V134.1Q278.3,134.1 278.3,134.1H307.7Q307.7,134.1 307.7,134.1V157.9Z" fill="#C9D1D9"/>
+<path d="M278.3,134.1V115.0Q278.3,115.0 278.3,115.0H307.7Q307.7,115.0 307.7,115.0V134.1Z" fill="#6E7681"/>
+<text x="293.0" y="228.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#6E7681" text-anchor="middle" letter-spacing="0.0">2015</text>
+<path d="M324.3,212.0V206.5Q324.3,204.5 326.3,204.5H351.7Q353.7,204.5 353.7,206.5V212.0Z" fill="#E2001A"/>
+<path d="M324.3,204.5V162.0Q324.3,162.0 324.3,162.0H353.7Q353.7,162.0 353.7,162.0V204.5Z" fill="#AEB7C2"/>
+<path d="M324.3,162.0V138.2Q324.3,138.2 324.3,138.2H353.7Q353.7,138.2 353.7,138.2V162.0Z" fill="#C9D1D9"/>
+<path d="M324.3,138.2V119.9Q324.3,119.9 324.3,119.9H353.7Q353.7,119.9 353.7,119.9V138.2Z" fill="#6E7681"/>
+<text x="339.0" y="228.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#6E7681" text-anchor="middle" letter-spacing="0.0">2016</text>
+<path d="M370.3,212.0V207.0Q370.3,205.0 372.3,205.0H397.7Q399.7,205.0 399.7,207.0V212.0Z" fill="#E2001A"/>
+<path d="M370.3,205.0V167.9Q370.3,167.9 370.3,167.9H399.7Q399.7,167.9 399.7,167.9V205.0Z" fill="#AEB7C2"/>
+<path d="M370.3,167.9V146.0Q370.3,146.0 370.3,146.0H399.7Q399.7,146.0 399.7,146.0V167.9Z" fill="#C9D1D9"/>
+<path d="M370.3,146.0V129.2Q370.3,129.2 370.3,129.2H399.7Q399.7,129.2 399.7,129.2V146.0Z" fill="#6E7681"/>
+<text x="385.0" y="228.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#6E7681" text-anchor="middle" letter-spacing="0.0">2017</text>
+<path d="M416.3,212.0V206.0Q416.3,204.0 418.3,204.0H443.7Q445.7,204.0 445.7,206.0V212.0Z" fill="#E2001A"/>
+<path d="M416.3,204.0V168.8Q416.3,168.8 416.3,168.8H445.7Q445.7,168.8 445.7,168.8V204.0Z" fill="#AEB7C2"/>
+<path d="M416.3,168.8V145.2Q416.3,145.2 416.3,145.2H445.7Q445.7,145.2 445.7,145.2V168.8Z" fill="#C9D1D9"/>
+<path d="M416.3,145.2V128.0Q416.3,128.0 416.3,128.0H445.7Q445.7,128.0 445.7,128.0V145.2Z" fill="#6E7681"/>
+<text x="431.0" y="228.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#6E7681" text-anchor="middle" letter-spacing="0.0">2018</text>
+<path d="M462.3,212.0V205.7Q462.3,203.7 464.3,203.7H489.7Q491.7,203.7 491.7,205.7V212.0Z" fill="#E2001A"/>
+<path d="M462.3,203.7V174.4Q462.3,174.4 462.3,174.4H491.7Q491.7,174.4 491.7,174.4V203.7Z" fill="#AEB7C2"/>
+<path d="M462.3,174.4V152.0Q462.3,152.0 462.3,152.0H491.7Q491.7,152.0 491.7,152.0V174.4Z" fill="#C9D1D9"/>
+<path d="M462.3,152.0V136.6Q462.3,136.6 462.3,136.6H491.7Q491.7,136.6 491.7,136.6V152.0Z" fill="#6E7681"/>
+<text x="477.0" y="228.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#6E7681" text-anchor="middle" letter-spacing="0.0">2019</text>
+<path d="M508.3,212.0V206.2Q508.3,204.2 510.3,204.2H535.7Q537.7,204.2 537.7,206.2V212.0Z" fill="#E2001A"/>
+<path d="M508.3,204.2V179.2Q508.3,179.2 508.3,179.2H537.7Q537.7,179.2 537.7,179.2V204.2Z" fill="#AEB7C2"/>
+<path d="M508.3,179.2V159.0Q508.3,159.0 508.3,159.0H537.7Q537.7,159.0 537.7,159.0V179.2Z" fill="#C9D1D9"/>
+<path d="M508.3,159.0V144.2Q508.3,144.2 508.3,144.2H537.7Q537.7,144.2 537.7,144.2V159.0Z" fill="#6E7681"/>
+<text x="523.0" y="228.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#6E7681" text-anchor="middle" letter-spacing="0.0">2020</text>
+<path d="M554.3,212.0V207.2Q554.3,205.2 556.3,205.2H581.7Q583.7,205.2 583.7,207.2V212.0Z" fill="#E2001A"/>
+<path d="M554.3,205.2V183.6Q554.3,183.6 554.3,183.6H583.7Q583.7,183.6 583.7,183.6V205.2Z" fill="#AEB7C2"/>
+<path d="M554.3,183.6V165.9Q554.3,165.9 554.3,165.9H583.7Q583.7,165.9 583.7,165.9V183.6Z" fill="#C9D1D9"/>
+<path d="M554.3,165.9V153.1Q554.3,153.1 554.3,153.1H583.7Q583.7,153.1 583.7,153.1V165.9Z" fill="#6E7681"/>
+<text x="569.0" y="228.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#6E7681" text-anchor="middle" letter-spacing="0.0">2021</text>
+<path d="M600.3,212.0V208.1Q600.3,206.1 602.3,206.1H627.7Q629.7,206.1 629.7,208.1V212.0Z" fill="#E2001A"/>
+<path d="M600.3,206.1V182.0Q600.3,182.0 600.3,182.0H629.7Q629.7,182.0 629.7,182.0V206.1Z" fill="#AEB7C2"/>
+<path d="M600.3,182.0V165.0Q600.3,165.0 600.3,165.0H629.7Q629.7,165.0 629.7,165.0V182.0Z" fill="#C9D1D9"/>
+<path d="M600.3,165.0V152.0Q600.3,152.0 600.3,152.0H629.7Q629.7,152.0 629.7,152.0V165.0Z" fill="#6E7681"/>
+<text x="615.0" y="228.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#6E7681" text-anchor="middle" letter-spacing="0.0">2022</text>
+<path d="M646.3,212.0V208.9Q646.3,206.9 648.3,206.9H673.7Q675.7,206.9 675.7,208.9V212.0Z" fill="#E2001A"/>
+<path d="M646.3,206.9V189.7Q646.3,189.7 646.3,189.7H675.7Q675.7,189.7 675.7,189.7V206.9Z" fill="#AEB7C2"/>
+<path d="M646.3,189.7V174.6Q646.3,174.6 646.3,174.6H675.7Q675.7,174.6 675.7,174.6V189.7Z" fill="#C9D1D9"/>
+<path d="M646.3,174.6V161.9Q646.3,161.9 646.3,161.9H675.7Q675.7,161.9 675.7,161.9V174.6Z" fill="#6E7681"/>
+<text x="661.0" y="228.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#6E7681" text-anchor="middle" letter-spacing="0.0">2023</text>
+<path d="M692.3,212.0V207.1Q692.3,205.1 694.3,205.1H719.7Q721.7,205.1 721.7,207.1V212.0Z" fill="#E2001A"/>
+<path d="M692.3,205.1V185.7Q692.3,185.7 692.3,185.7H721.7Q721.7,185.7 721.7,185.7V205.1Z" fill="#AEB7C2"/>
+<path d="M692.3,185.7V167.6Q692.3,167.6 692.3,167.6H721.7Q721.7,167.6 721.7,167.6V185.7Z" fill="#C9D1D9"/>
+<path d="M692.3,167.6V151.6Q692.3,151.6 692.3,151.6H721.7Q721.7,151.6 721.7,151.6V167.6Z" fill="#6E7681"/>
+<text x="707.0" y="228.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#6E7681" text-anchor="middle" letter-spacing="0.0">2024</text>
+<path d="M738.3,212.0V205.5Q738.3,203.5 740.3,203.5H765.7Q767.7,203.5 767.7,205.5V212.0Z" fill="#E2001A"/>
+<path d="M738.3,203.5V175.8Q738.3,175.8 738.3,175.8H767.7Q767.7,175.8 767.7,175.8V203.5Z" fill="#AEB7C2"/>
+<path d="M738.3,175.8V153.4Q738.3,153.4 738.3,153.4H767.7Q767.7,153.4 767.7,153.4V175.8Z" fill="#C9D1D9"/>
+<path d="M738.3,153.4V132.6Q738.3,132.6 738.3,132.6H767.7Q767.7,132.6 767.7,132.6V153.4Z" fill="#6E7681"/>
+<text x="753.0" y="228.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#6E7681" text-anchor="middle" letter-spacing="0.0">2025</text>
+<text x="24.0" y="272.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#9AA4B2" text-anchor="start" letter-spacing="1.1">AUF GEH- UND RADWEGEN</text>
+<text x="24.0" y="308.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#FFFFFF" text-anchor="start" letter-spacing="0.0">84.597</text>
+<text x="24.0" y="328.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#9AA4B2" text-anchor="start" letter-spacing="0.0">im Jahr 2025</text>
+<rect x="24" y="349" width="10" height="10" rx="2" fill="#E2001A"/>
+<text x="40.0" y="358.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#C9D1D9" text-anchor="start" letter-spacing="0.0">Gehweg</text>
+<rect x="24" y="367" width="10" height="10" rx="2" fill="#FF8A96"/>
+<text x="40.0" y="376.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#C9D1D9" text-anchor="start" letter-spacing="0.0">Radweg</text>
+<rect x="24" y="385" width="10" height="10" rx="2" fill="#B3172B"/>
+<text x="40.0" y="394.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#C9D1D9" text-anchor="start" letter-spacing="0.0">Geh- und Radweg</text>
+<line x1="270" x2="776" y1="408.0" y2="408.0" stroke="#2A3038"/>
+<text x="262.0" y="412.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#6E7681" text-anchor="end" letter-spacing="0.0">0</text>
+<line x1="270" x2="776" y1="348.0" y2="348.0" stroke="#2A3038"/>
+<text x="262.0" y="352.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#6E7681" text-anchor="end" letter-spacing="0.0">50.000</text>
+<line x1="270" x2="776" y1="288.0" y2="288.0" stroke="#2A3038"/>
+<text x="262.0" y="292.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#6E7681" text-anchor="end" letter-spacing="0.0">100.000</text>
+<path d="M278.3,408.0V327.3Q278.3,325.3 280.3,325.3H305.7Q307.7,325.3 307.7,327.3V408.0Z" fill="#E2001A"/>
+<path d="M278.3,325.3V321.2Q278.3,321.2 278.3,321.2H307.7Q307.7,321.2 307.7,321.2V325.3Z" fill="#FF8A96"/>
+<path d="M278.3,321.2V315.3Q278.3,315.3 278.3,315.3H307.7Q307.7,315.3 307.7,315.3V321.2Z" fill="#B3172B"/>
+<text x="293.0" y="424.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#6E7681" text-anchor="middle" letter-spacing="0.0">2015</text>
+<path d="M324.3,408.0V329.0Q324.3,327.0 326.3,327.0H351.7Q353.7,327.0 353.7,329.0V408.0Z" fill="#E2001A"/>
+<path d="M324.3,327.0V323.4Q324.3,323.4 324.3,323.4H353.7Q353.7,323.4 353.7,323.4V327.0Z" fill="#FF8A96"/>
+<path d="M324.3,323.4V317.8Q324.3,317.8 324.3,317.8H353.7Q353.7,317.8 353.7,317.8V323.4Z" fill="#B3172B"/>
+<text x="339.0" y="424.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#6E7681" text-anchor="middle" letter-spacing="0.0">2016</text>
+<path d="M370.3,408.0V335.0Q370.3,333.0 372.3,333.0H397.7Q399.7,333.0 399.7,335.0V408.0Z" fill="#E2001A"/>
+<path d="M370.3,333.0V329.2Q370.3,329.2 370.3,329.2H399.7Q399.7,329.2 399.7,329.2V333.0Z" fill="#FF8A96"/>
+<path d="M370.3,329.2V323.5Q370.3,323.5 370.3,323.5H399.7Q399.7,323.5 399.7,323.5V329.2Z" fill="#B3172B"/>
+<text x="385.0" y="424.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#6E7681" text-anchor="middle" letter-spacing="0.0">2017</text>
+<path d="M416.3,408.0V323.1Q416.3,321.1 418.3,321.1H443.7Q445.7,321.1 445.7,323.1V408.0Z" fill="#E2001A"/>
+<path d="M416.3,321.1V316.5Q416.3,316.5 416.3,316.5H445.7Q445.7,316.5 445.7,316.5V321.1Z" fill="#FF8A96"/>
+<path d="M416.3,316.5V312.0Q416.3,312.0 416.3,312.0H445.7Q445.7,312.0 445.7,312.0V316.5Z" fill="#B3172B"/>
+<text x="431.0" y="424.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#6E7681" text-anchor="middle" letter-spacing="0.0">2018</text>
+<path d="M462.3,408.0V324.6Q462.3,322.6 464.3,322.6H489.7Q491.7,322.6 491.7,324.6V408.0Z" fill="#E2001A"/>
+<path d="M462.3,322.6V313.3Q462.3,313.3 462.3,313.3H491.7Q491.7,313.3 491.7,313.3V322.6Z" fill="#FF8A96"/>
+<path d="M462.3,313.3V308.7Q462.3,308.7 462.3,308.7H491.7Q491.7,308.7 491.7,308.7V313.3Z" fill="#B3172B"/>
+<text x="477.0" y="424.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#6E7681" text-anchor="middle" letter-spacing="0.0">2019</text>
+<path d="M508.3,408.0V325.3Q508.3,323.3 510.3,323.3H535.7Q537.7,323.3 537.7,325.3V408.0Z" fill="#E2001A"/>
+<path d="M508.3,323.3V319.0Q508.3,319.0 508.3,319.0H537.7Q537.7,319.0 537.7,319.0V323.3Z" fill="#FF8A96"/>
+<path d="M508.3,319.0V314.7Q508.3,314.7 508.3,314.7H537.7Q537.7,314.7 537.7,314.7V319.0Z" fill="#B3172B"/>
+<text x="523.0" y="424.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#6E7681" text-anchor="middle" letter-spacing="0.0">2020</text>
+<path d="M554.3,408.0V336.1Q554.3,334.1 556.3,334.1H581.7Q583.7,334.1 583.7,336.1V408.0Z" fill="#E2001A"/>
+<path d="M554.3,334.1V330.6Q554.3,330.6 554.3,330.6H583.7Q583.7,330.6 583.7,330.6V334.1Z" fill="#FF8A96"/>
+<path d="M554.3,330.6V326.9Q554.3,326.9 554.3,326.9H583.7Q583.7,326.9 583.7,326.9V330.6Z" fill="#B3172B"/>
+<text x="569.0" y="424.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#6E7681" text-anchor="middle" letter-spacing="0.0">2021</text>
+<path d="M600.3,408.0V350.6Q600.3,348.6 602.3,348.6H627.7Q629.7,348.6 629.7,350.6V408.0Z" fill="#E2001A"/>
+<path d="M600.3,348.6V345.9Q600.3,345.9 600.3,345.9H629.7Q629.7,345.9 629.7,345.9V348.6Z" fill="#FF8A96"/>
+<path d="M600.3,345.9V336.9Q600.3,336.9 600.3,336.9H629.7Q629.7,336.9 629.7,336.9V345.9Z" fill="#B3172B"/>
+<text x="615.0" y="424.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#6E7681" text-anchor="middle" letter-spacing="0.0">2022</text>
+<path d="M646.3,408.0V357.0Q646.3,355.0 648.3,355.0H673.7Q675.7,355.0 675.7,357.0V408.0Z" fill="#E2001A"/>
+<path d="M646.3,355.0V352.6Q646.3,352.6 646.3,352.6H675.7Q675.7,352.6 675.7,352.6V355.0Z" fill="#FF8A96"/>
+<path d="M646.3,352.6V346.7Q646.3,346.7 646.3,346.7H675.7Q675.7,346.7 675.7,346.7V352.6Z" fill="#B3172B"/>
+<text x="661.0" y="424.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#6E7681" text-anchor="middle" letter-spacing="0.0">2023</text>
+<path d="M692.3,408.0V339.3Q692.3,337.3 694.3,337.3H719.7Q721.7,337.3 721.7,339.3V408.0Z" fill="#E2001A"/>
+<path d="M692.3,337.3V333.8Q692.3,333.8 692.3,333.8H721.7Q721.7,333.8 721.7,333.8V337.3Z" fill="#FF8A96"/>
+<path d="M692.3,333.8V325.7Q692.3,325.7 692.3,325.7H721.7Q721.7,325.7 721.7,325.7V333.8Z" fill="#B3172B"/>
+<text x="707.0" y="424.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#6E7681" text-anchor="middle" letter-spacing="0.0">2024</text>
+<path d="M738.3,408.0V322.2Q738.3,320.2 740.3,320.2H765.7Q767.7,320.2 767.7,322.2V408.0Z" fill="#E2001A"/>
+<path d="M738.3,320.2V315.4Q738.3,315.4 738.3,315.4H767.7Q767.7,315.4 767.7,315.4V320.2Z" fill="#FF8A96"/>
+<path d="M738.3,315.4V306.5Q738.3,306.5 738.3,306.5H767.7Q767.7,306.5 767.7,306.5V315.4Z" fill="#B3172B"/>
+<text x="753.0" y="424.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" fill="#6E7681" text-anchor="middle" letter-spacing="0.0">2025</text>
+<text x="24.0" y="472.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#6E7681" text-anchor="start" letter-spacing="0.0">Zählt Verwarnungen, nicht Falschparker: Mehr Kontrollen ergeben mehr Verwarnungen.</text>
+</svg>

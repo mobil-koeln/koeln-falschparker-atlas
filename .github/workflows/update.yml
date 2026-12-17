@@ -1,0 +1,68 @@
+# Prüft einmal im Monat, ob die Stadt Köln ein neues Jahr der Bußgelddaten veröffentlicht oder eine Datei geändert
+# hat. Wenn ja, zählt es alle Jahre neu und committet Daten, Grafiken, README und Daten der Website nach main.
+#
+# Von Hand: Actions -> "Update Falschparker data" -> Run workflow.
+name: Update Falschparker data
+
+on:
+  schedule:
+    - cron: "17 5 3 * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Auch ohne neue Daten alles neu zählen"
+        type: boolean
+        default: false
+
+concurrency:
+  group: falschparker-data
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: astral-sh/setup-uv@v10.4.2
+        with:
+          enable-cache: true
+
+      - name: Install dependencies
+        run: uv sync --locked
+
+      # Die Rohdaten (rund 550 MB) liegen nicht im Repo; der Cache spart das erneute Laden unveränderter Jahre.
+      - uses: actions/cache@v6
+        with:
+          path: .cache
+          key: rohdaten-${{ hashFiles('data/quellen.csv') }}
+          restore-keys: rohdaten-
+
+      - name: Fetch
+        run: uv run --frozen falschparker fetch
+
+      - name: Build and report
+        id: build
+        run: |
+          if git diff --quiet data/quellen.csv && [ "${{ inputs.force }}" != "true" ]; then
+            echo "Keine neuen Daten."
+            exit 0
+          fi
+          uv run --frozen falschparker build
+          uv run --frozen falschparker report
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add README.md data docs/images site/data
+          if git diff --cached --quiet; then
+            echo "Nichts geändert."
+            exit 0
+          fi
+          git commit -q -m "data: $(TZ=Europe/Berlin date '+%Y-%m-%d')"
+          git push --quiet origin HEAD:main

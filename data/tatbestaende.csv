@@ -1,0 +1,777 @@
+tatbestand,kategorie,verwarnungen,text
+113140,Parkschein,2861370,Sie parkten im Bereich eines Parkscheinautomaten ohne gültigen Parkschein.
+141312,Haltverbot,1080634,Sie parkten im absoluten Haltverbot (Zeichen 283).
+141322,Haltverbot,686331,Sie parkten unzulässig im eingeschränkten Haltverbot (Zeichen 286).
+112402,Gehweg,286393,Sie parkten verbotswidrig auf dem Gehweg.
+142103,Verkehrsberuhigter Bereich,244467,"Sie parkten in einem verkehrsberuhigten Bereich (Zeichen 325.1, 325.2) verbotswidrig außerhalb der zum Parken gekennzeichneten Flächen."
+112454,Gehweg,204985,Sie parkten verbotswidrig auf dem Gehweg.
+141313,Haltverbot,191365,Sie parkten im absoluten Haltverbot (Zeichen 283) und behinderten +) dadurch Andere.
+329113,Hauptuntersuchung,120525,"Sie unterließen es, das Fahrzeug, für das nach Nr. 2.1 der Anlage VIII *) keine Sicherheitsprüfung vorgeschrieben ist, zur fälligen Hauptuntersuchung vorzuführen. Der Termin **) war um mehr als 2 bis zu 4 Monate überschritten."
+141245,Sonstiges,116104,Sie benutzten die Sperrfläche (Zeichen 298) zum Parken.
+112403,Gehweg,107357,Sie parkten verbotswidrig auf dem Gehweg und behinderten +) dadurch Andere.
+113141,Parkschein,105826,Sie parkten im Bereich eines Parkscheinautomaten ohne gültigen Parkschein - länger als 30 Minuten.
+141621,Umweltzone,103528,"Sie nahmen trotz eines Verkehrsverbots zur Verminderung schädlicher Luftverunreinigungen (Zeichen 270.1, 270.2) mit einem Kraftfahrzeug am Verkehr teil."
+113144,Parkschein,98702,Sie parkten im Bereich eines Parkscheinautomaten ohne gültigen Parkschein - länger als 3 Stunden.
+113142,Parkschein,94490,Sie parkten im Bereich eines Parkscheinautomaten ohne gültigen Parkschein - länger als 1 Stunde.
+937221,Code nicht im Katalog,85323,
+141323,Haltverbot,85310,Sie parkten unzulässig im eingeschränkten Haltverbot (Zeichen 286) und behinderten +) dadurch Andere.
+113143,Parkschein,64475,Sie parkten im Bereich eines Parkscheinautomaten ohne gültigen Parkschein - länger als 2 Stunden.
+141314,Haltverbot,63903,Sie parkten länger als 1 Stunde im absoluten Haltverbot (Zeichen 283).
+329119,Hauptuntersuchung,63171,"Sie unterließen es, das Fahrzeug, für das nach Nr. 2.1 der Anlage VIII *) keine Sicherheitsprüfung vorgeschrieben ist, zur fälligen Hauptuntersuchung vorzuführen. Der Termin **) war um mehr als 4 bis zu 8 Monate überschritten."
+142252,Bewohnerparkplatz,59945,"Sie parkten auf einem Sonderparkplatz für Bewohner (Zeichen <314/315>) mit Zusatzzeichen für ""Bewohner mit besonderem Parkausweis"". Ein besonderer Parkausweis lag nicht gut lesbar aus."
+900321,Code nicht im Katalog,55967,
+141324,Haltverbot,54389,Sie parkten unzulässig länger als 1 Stunde im eingeschränkten Haltverbot (Zeichen 286).
+142278,Schwerbehindertenparkplatz,52063,"Sie parkten auf einem Sonderparkplatz für Schwerbehinderte mit außergewöhnlicher Gehbehinderung, beidseitiger Amelie oder Phokomelie, mit vergleichbaren Funktionseinschränkungen sowie für blinde Menschen (Zeichen <314/315> und Zusatzzeichen mit Rollstuhlfahrersinnbild). Ein besonderer Parkausweis lag nicht gut lesbar aus."
+910321,Code nicht im Katalog,51542,
+112062,Sonstiges,48305,Sie parkten nicht am rechten Fahrbahnrand.
+142278.A,Schwerbehindertenparkplatz,45411,"Sie parkten auf einem Sonderparkplatz für Schwerbehinderte mit außergewöhnlicher Gehbehinderung, beidseitiger Amelie oder Phokomelie, mit vergleichbaren Funktionseinschränkungen sowie für blinde Menschen (Zeichen <314/315> und Zusatzzeichen mit Rollstuhlfahrersinnbild). Ein besonderer Parkausweis lag nicht gut lesbar aus."
+112272,Kreuzung,37587,Sie parkten weniger als 5 Meter hinter der <Kreuzung/Einmündung>.
+112216,Feuerwehrzufahrt,33948,Sie parkten vor oder in einer amtlich gekennzeichneten Feuerwehrzufahrt.
+935921,Code nicht im Katalog,29906,
+141310,Haltverbot,29513,Sie hielten im absoluten Haltverbot (Zeichen 283).
+112262,Kreuzung,26702,Sie parkten weniger als 5 Meter vor der <Kreuzung/Einmündung>.
+112655,Gehweg,25720,Sie parkten verbotswidrig auf dem Gehweg und behinderten +) dadurch Andere.
+112273,Kreuzung,25236,Sie parkten weniger als 5 Meter hinter der <Kreuzung/Einmündung> und behinderten +) dadurch Andere.
+141382,Taxistand und Busspur,23584,Sie parkten verbotswidrig im Bereich eines Taxenstandes (Zeichen 229).
+141315,Haltverbot,23371,Sie parkten länger als 1 Stunde im absoluten Haltverbot (Zeichen 283) und behinderten +) dadurch Andere.
+141184,Geh- und Radweg,22180,"Sie parkten <auf dem Gehweg/auf dem gemeinsamen Geh- und Radweg/ auf dem Gehweg eines getrennten Rad- und Gehwegs/im Bereich einer Fußgängerzone>, der durch Zeichen <239/240/241/242.1> gesperrt war."
+142262,Sonstiges,21712,"Sie parkten auf einem Parkplatz (Zeichen 314), obwohl dies durch Zusatzzeichen *) für Sie verboten war."
+141106.B,Gehweg,21441,"Sie parkten in einem Fußgängerbereich, der durch Zeichen <239/242.1, 242.2/250> gesperrt war."
+141325,Haltverbot,20761,Sie parkten unzulässig länger als 1 Stunde im eingeschränkten Haltverbot (Zeichen 286) und behinderten +) dadurch Andere.
+329610,Hauptuntersuchung,19648,"Sie unterließen es, das Fahrzeug, für das nach Nr. 2.1 der Anlage VIII *) keine Sicherheitsprüfung vorgeschrieben ist, zur fälligen Hauptuntersuchung vorzuführen. Der Termin **) war um mehr als 8 Monate überschritten."
+112404,Gehweg,18441,Sie parkten länger als 1 Stunde verbotswidrig auf dem Gehweg.
+112263,Kreuzung,18357,Sie parkten weniger als 5 Meter vor der <Kreuzung/Einmündung> und behinderten +) dadurch Andere.
+142252.A,Bewohnerparkplatz,18035,"Sie parkten auf einem Sonderparkplatz für Bewohner (Zeichen <314/315>) mit Zusatzzeichen für ""Bewohner mit besonderem Parkausweis"". Ein besonderer Parkausweis lag nicht gut lesbar aus."
+112293,Sonstiges,17579,Sie parkten im Bereich einer Grundstücksein- bzw. -ausfahrt und behinderten +) dadurch Andere.
+927421,Code nicht im Katalog,16703,
+141106,Gehweg,12949,"Sie parkten in einem Fußgängerbereich, der durch Zeichen <239/242.1, 242.2/250> gesperrt war."
+141342,Sonstiges,12799,Sie parkten auf einem durch Richtungspfeile (Zeichen 297) gekennzeichneten Fahrbahnteil.
+113180.C,Parkschein,12704,"Sie parkten <an einer nicht funktionsfähigen Parkuhr/im Bereich eines nicht funktionsfähigen Parkscheinautomaten>, ohne eine Parkscheibe (Bild 318) von außen gut lesbar im oder am Fahrzeug angebracht zu haben."
+112273.B,Kreuzung,12672,Sie parkten weniger als 5 Meter hinter der <Kreuzung/Einmündung> und behinderten +) dadurch Andere.
+924921,Code nicht im Katalog,12278,
+141412,Sonstiges,11992,"Sie parkten, obwohl zwischen Ihrem Fahrzeug und der Fahrstreifenbegrenzung (Zeichen <295/296>) ein Abstand von weniger als 3 Metern verblieb."
+112373,Sonstiges,11774,Sie parkten vor einer Bordsteinabsenkung und behinderten +) dadurch Andere.
+112412,Zweite Reihe,11672,Sie parkten unzulässig in der zweiten Reihe.
+112272.B,Kreuzung,11288,Sie parkten weniger als 5 Meter hinter der <Kreuzung/Einmündung>.
+141413,Sonstiges,9641,"Sie parkten, obwohl zwischen Ihrem Fahrzeug und der Fahrstreifenbegrenzung (Zeichen <295/296>) ein Abstand von weniger als 3 Metern verblieb, und behinderten +) dadurch Andere."
+112263.B,Kreuzung,9400,Sie parkten weniger als 5 Meter vor der <Kreuzung/Einmündung> und behinderten +) dadurch Andere.
+101133,E-Scooter,9184,Sie behinderten +) durch das Abstellen eines Elektrokleinstfahrzeugs auf <dem Gehweg/der Radverkehrsanlage/der Fahrbahn/einer Verkehrsfläche> Andere.
+112042,Sonstiges,8717,Sie parkten verbotswidrig auf <der linken Fahrbahnseite/dem linken Seitenstreifen>.
+112372,Sonstiges,8648,Sie parkten vor einer Bordsteinabsenkung.
+112292,Sonstiges,8402,Sie parkten im Bereich einer Grundstücksein- bzw. -ausfahrt.
+142106,Verkehrsberuhigter Bereich,8387,"Sie parkten in einem verkehrsberuhigten Bereich (Zeichen 325.1, 325.2) verbotswidrig außerhalb der zum Parken gekennzeichneten Flächen länger als 3 Stunden."
+112112,Sonstiges,8199,Sie parkten im Bereich einer scharfen Kurve.
+112464,Zweite Reihe,7981,Sie parkten unzulässig in der zweiten Reihe.
+141118,Haltverbot,7848,"Sie parkten im eingeschränkten Haltverbot für eine Zone (Zeichen 290.1, 290.2)."
+112262.B,Kreuzung,7677,Sie parkten weniger als 5 Meter vor der <Kreuzung/Einmündung>.
+141311,Haltverbot,7630,Sie hielten im absoluten Haltverbot (Zeichen 283) und behinderten +) dadurch Andere.
+141101,Radweg,7445,Sie parkten auf einem Radweg (Zeichen 237) und behinderten +) dadurch Andere.
+141412.A,Sonstiges,7287,"Sie parkten, obwohl zwischen Ihrem Fahrzeug und der Fahrstreifenbegrenzung (Zeichen <295/296>) ein Abstand von weniger als 3 Metern verblieb."
+142284,Ladeplatz,7270,Sie parkten unberechtigt auf einem Parkplatz für elektrisch betriebene Fahrzeuge (Zeichen <314/315>) mit Zusatzzeichen.
+141402,Taxistand und Busspur,7221,Sie parkten in einem Abstand von weniger als 15 Metern von einem Haltestellenschild (Zeichen 224).
+112273.A,Kreuzung,7069,Sie parkten weniger als 5 Meter hinter der <Kreuzung/Einmündung> und behinderten +) dadurch Andere.
+112656,Gehweg,7010,Sie parkten länger als 1 Stunde verbotswidrig auf dem Gehweg.
+141413.A,Sonstiges,6997,"Sie parkten, obwohl zwischen Ihrem Fahrzeug und der Fahrstreifenbegrenzung (Zeichen <295/296>) ein Abstand von weniger als 3 Metern verblieb, und behinderten +) dadurch Andere."
+112405,Gehweg,6907,Sie parkten länger als 1 Stunde verbotswidrig auf dem Gehweg und behinderten +) dadurch Andere.
+142222,Sonstiges,6686,Sie parkten auf einem Gehweg entgegen der durch Zeichen 315 vorgeschriebenen Aufstellungsart.
+141392,Haltverbot,6501,"Sie parkten im eingeschränkten Haltverbot <(Zeichen 286)/ (Zeichen 290.1, 290.2)> mit Zusatzzeichen ""Bewohner mit Parkausweis frei"". Ein besonderer Parkausweis lag nicht gut lesbar aus."
+901020,Code nicht im Katalog,6452,
+142273,Radweg,6366,Sie parkten verbotswidrig auf einem Schutzstreifen für den Radverkehr (Zeichen 340) und behinderten +) dadurch Andere.
+112042.A,Sonstiges,5996,Sie parkten verbotswidrig auf <der linken Fahrbahnseite/dem linken Seitenstreifen>.
+112272.A,Kreuzung,5949,Sie parkten weniger als 5 Meter hinter der <Kreuzung/Einmündung>.
+141112,Geh- und Radweg,5674,Sie parkten auf einem Geh- und Radweg (Zeichen <240/241>).
+910421,Code nicht im Katalog,5580,
+112484,Sonstiges,5488,Sie parkten bei zulässigem Gehwegparken (Zeichen 315) nicht auf dem rechten Gehweg.
+112263.A,Kreuzung,5417,Sie parkten weniger als 5 Meter vor der <Kreuzung/Einmündung> und behinderten +) dadurch Andere.
+141112.B,Geh- und Radweg,5257,Sie parkten auf einem Geh- und Radweg (Zeichen <240/241>).
+142104,Verkehrsberuhigter Bereich,5217,"Sie parkten in einem verkehrsberuhigten Bereich (Zeichen 325.1, 325.2) verbotswidrig außerhalb der zum Parken gekennzeichneten Flächen und behinderten +) dadurch Andere."
+937421,Code nicht im Katalog,5157,
+141015,Sonstiges,4989,Sie parkten nicht entsprechend der Parkflächenmarkierung.
+112103,Sonstiges,4886,Sie parkten an einer <engen/unübersichtlichen> Straßenstelle und behinderten +) dadurch den fließenden Verkehr.
+141302,Fußgängerüberweg,4863,Sie parkten in einem Abstand von weniger als 5 Metern vor einem Fußgängerüberweg.
+141056,Feuerwehrzufahrt,4854,Sie parkten verbotswidrig im Bereich <einer Feuerwehranfahrtszone/ einer Feuerwehrzufahrt/eines Rettungsweges> (Zeichen 283 mit Zusatzzeichen).
+141383,Taxistand und Busspur,4795,Sie parkten verbotswidrig im Bereich eines Taxenstandes (Zeichen 229) und behinderten +) dadurch den Taxenverkehr.
+112050,Gehweg,4637,Sie hielten verbotswidrig auf dem Gehweg.
+113180,Parkschein,4591,"Sie parkten <an einer nicht funktionsfähigen Parkuhr/im Bereich eines nicht funktionsfähigen Parkscheinautomaten>, ohne eine Parkscheibe (Bild 318) von außen gut lesbar im oder am Fahrzeug angebracht zu haben."
+142272,Radweg,4564,Sie parkten verbotswidrig auf einem Schutzstreifen für den Radverkehr (Zeichen 340).
+141194,Geh- und Radweg,4502,Sie parkten auf einem Geh- und Radweg (Zeichen <240/241>).
+112042.B,Sonstiges,4463,Sie parkten verbotswidrig auf <der linken Fahrbahnseite/dem linken Seitenstreifen>.
+141343,Sonstiges,4376,Sie parkten auf einem durch Richtungspfeile (Zeichen 297) gekennzeichneten Fahrbahnteil und behinderten +) dadurch Andere.
+112413,Zweite Reihe,4148,Sie parkten unzulässig in der zweiten Reihe und behinderten +) dadurch Andere.
+141113.A,Geh- und Radweg,4124,Sie parkten auf einem Geh- und Radweg (Zeichen <240/241>) und behinderten +) dadurch Andere.
+937321,Code nicht im Katalog,4090,
+112262.A,Kreuzung,4007,Sie parkten weniger als 5 Meter vor der <Kreuzung/Einmündung>.
+112102,Sonstiges,3906,Sie parkten an einer <engen/unübersichtlichen> Straßenstelle.
+141112.A,Geh- und Radweg,3904,Sie parkten auf einem Geh- und Radweg (Zeichen <240/241>).
+112113,Sonstiges,3780,Sie parkten im Bereich einer scharfen Kurve und behinderten +) dadurch den fließenden Verkehr.
+141303,Fußgängerüberweg,3775,Sie parkten in einem Abstand von weniger als 5 Metern vor einem Fußgängerüberweg und behinderten +) dadurch Andere.
+112063,Sonstiges,3724,Sie parkten nicht am rechten Fahrbahnrand und behinderten +) dadurch Andere.
+141100,Radweg,3705,Sie parkten auf einem Radweg (Zeichen 237).
+113150,Parkschein,3565,"Sie parkten im Bereich eines Parkscheinautomaten, ohne den Parkschein von außen gut lesbar im oder am Fahrzeug angebracht zu haben."
+141113.B,Geh- und Radweg,3532,Sie parkten auf einem Geh- und Radweg (Zeichen <240/241>) und behinderten +) dadurch Andere.
+112432,Sonstiges,3477,Sie parkten bei zulässigem Gehwegparken (Zeichen 315) nicht auf dem Gehweg.
+112103.A,Sonstiges,3278,Sie parkten an einer <engen/unübersichtlichen> Straßenstelle und behinderten +) dadurch den fließenden Verkehr.
+113200.B,Parkschein,3149,"Sie parkten <an einer nicht funktionsfähigen Parkuhr/im Bereich eines nicht funktionsfähigen Parkscheinautomaten>, ohne die Parkscheibe (Bild 318) richtig eingestellt zu haben."
+112064,Sonstiges,3117,Sie parkten länger als 1 Stunde nicht am rechten Fahrbahnrand.
+142252.B,Bewohnerparkplatz,3063,"Sie parkten auf einem Sonderparkplatz für Bewohner (Zeichen <314/315>) mit Zusatzzeichen für ""Bewohner mit besonderem Parkausweis"". Ein besonderer Parkausweis lag nicht gut lesbar aus."
+142253,Bewohnerparkplatz,3024,"Sie parkten auf einem Sonderparkplatz für Bewohner (Zeichen <314/315>) mit Zusatzzeichen für ""Bewohner mit besonderem Parkausweis"" und behinderten +) dadurch Andere. Ein besonderer Parkausweis lag nicht gut lesbar aus."
+141056.A,Feuerwehrzufahrt,2940,Sie parkten verbotswidrig im Bereich <einer Feuerwehranfahrtszone/ einer Feuerwehrzufahrt/eines Rettungsweges> (Zeichen 283 mit Zusatzzeichen).
+112398,Sonstiges,2906,Sie parkten den Kraftfahrzeuganhänger ohne Zugfahrzeug länger als zwei Wochen *).
+142170,Radweg,2883,Sie hielten verbotswidrig auf einem Schutzstreifen für den Radverkehr (Zeichen 340).
+910121,Code nicht im Katalog,2500,
+112302,Sonstiges,2476,Sie parkten auf einer schmalen Fahrbahn gegenüber einer Grundstücksein- bzw. -ausfahrt.
+141113,Geh- und Radweg,2297,Sie parkten auf einem Geh- und Radweg (Zeichen <240/241>) und behinderten +) dadurch Andere.
+141062.E,Sonstiges,2291,"Sie parkten in einem Verkehrsbereich, der durch Zeichen <250/251/253/255/260> gesperrt war."
+928121,Code nicht im Katalog,2099,
+112102.A,Sonstiges,2093,Sie parkten an einer <engen/unübersichtlichen> Straßenstelle.
+141062,Sonstiges,2068,"Sie parkten in einem Verkehrsbereich, der durch Zeichen <250/251/253/255/260> gesperrt war."
+141174,Radweg,1976,Sie parkten auf einem <Radweg/Radfahrstreifen> (Zeichen 237).
+112657,Gehweg,1880,Sie parkten länger als 1 Stunde verbotswidrig auf dem Gehweg und behinderten +) dadurch Andere.
+927521,Code nicht im Katalog,1879,
+141026,Sonstiges,1851,Sie parkten innerhalb einer Grenzmarkierung (Zeichen 299) für ein Parkverbot.
+112474,Radweg,1778,Sie parkten auf einem unbeschilderten Radweg.
+112051,Gehweg,1766,Sie hielten verbotswidrig auf dem Gehweg und behinderten +) dadurch Andere.
+936121,Code nicht im Katalog,1766,
+112443,Radweg,1752,Sie parkten auf einem unbeschilderten Radweg und behinderten +) dadurch Andere.
+113200,Parkschein,1729,"Sie parkten <an einer nicht funktionsfähigen Parkuhr/im Bereich eines nicht funktionsfähigen Parkscheinautomaten>, ohne die Parkscheibe (Bild 318) richtig eingestellt zu haben."
+141062.A,Sonstiges,1711,"Sie parkten in einem Verkehrsbereich, der durch Zeichen <250/251/253/255/260> gesperrt war."
+925021,Code nicht im Katalog,1682,
+101048,Fußgängerüberweg,1667,Sie behinderten +) durch das Parken auf einer Fußgängerfurt der Lichtzeichenanlage Andere.
+112210,Feuerwehrzufahrt,1633,Sie hielten vor oder in einer amtlich gekennzeichneten Feuerwehrzufahrt.
+141403,Taxistand und Busspur,1614,Sie parkten in einem Abstand von weniger als 15 Metern von einem Haltestellenschild (Zeichen 224) und behinderten +) dadurch Andere.
+141775,Radweg,1590,Sie parkten auf einem <Radweg/Radfahrstreifen> (Zeichen 237) und behinderten +) dadurch Andere.
+112411,Zweite Reihe,1589,Sie hielten unzulässig in der zweiten Reihe und behinderten +) dadurch Andere.
+112282,Sonstiges,1534,Sie parkten verbotswidrig und verhinderten dadurch die Benutzung gekennzeichneter Parkflächen.
+910521,Code nicht im Katalog,1472,
+141422,Sonstiges,1450,Sie parkten innerhalb einer Grenzmarkierung (Zeichen 299) für ein Parkverbot.
+112410,Zweite Reihe,1433,Sie hielten unzulässig in der zweiten Reihe.
+141164,Sonstiges,1433,"Sie parkten in einem Verkehrsbereich, der durch Zeichen <250/251/253/255/260> gesperrt war."
+112442,Radweg,1380,Sie parkten auf einem unbeschilderten Radweg.
+112076,Sonstiges,1353,Sie parkten in der Einbahnstraße entgegen der Fahrtrichtung.
+912216,Code nicht im Katalog,1336,
+112274,Kreuzung,1319,Sie parkten länger als 3 Stunden weniger als 5 Meter hinter der <Kreuzung/Einmündung>.
+142212,Sonstiges,1314,"Sie parkten auf einem Gehweg, der durch Zeichen 315 für Fahrzeuge bis zu 2,8 t zum Gehwegparken freigegeben war, obwohl Ihr Fahrzeug mehr als 2,8 t zulässige Gesamtmasse hat."
+112414,Zweite Reihe,1306,Sie parkten länger als 15 Minuten unzulässig in der zweiten Reihe.
+141018,Sonstiges,1266,Sie parkten nicht entsprechend der Parkflächenmarkierung und behinderten +) dadurch Andere.
+142254,Bewohnerparkplatz,1223,"Sie parkten länger als 3 Stunden auf einem Sonderparkplatz für Bewohner (Zeichen <314/315>) mit Zusatzzeichen für ""Bewohner mit besonderem Parkausweis"". Ein besonderer Parkausweis lag nicht gut lesbar aus."
+142263,Sonstiges,1116,"Sie parkten auf einem Parkplatz (Zeichen 314), obwohl dies durch Zusatzzeichen *) für Sie verboten war, und behinderten +) dadurch Andere."
+141384,Taxistand und Busspur,1104,Sie parkten verbotswidrig länger als 1 Stunde im Bereich eines Taxenstandes (Zeichen 229).
+142671,Radweg,1055,Sie hielten verbotswidrig auf einem Schutzstreifen für den Radverkehr (Zeichen 340) und behinderten +) dadurch Andere.
+141352,Haltverbot,1013,Sie parkten innerhalb einer Grenzmarkierung (Zeichen 299) für ein Haltverbot.
+141293,Fußgängerüberweg,1006,Sie parkten auf einem Fußgängerüberweg und behinderten +) dadurch Andere.
+101106,Sonstiges,987,Sie behinderten +) durch Außer-Acht-Lassen der im Straßenverkehr erforderlichen Sorgfalt Andere mehr als nach den Umständen unvermeidbar.
+142290,Sonstiges,974,Sie parkten unberechtigt auf einem Parkplatz für Carsharingfahrzeuge (Zeichen <314/315>) mit Zusatzzeichen. Eine Carsharingplakette war nicht deutlich sichtbar angebracht.
+141121,Haltverbot,911,"Sie parkten länger als 1 Stunde im eingeschränkten Haltverbot für eine Zone (Zeichen 290.1, 290.2)."
+141203,Taxistand und Busspur,885,Sie benutzten verbotswidrig einen Sonderfahrstreifen (Zeichen 245) für Omnibusse oder Taxen und behinderten +) den Linien- bzw. Taxenverkehr.
+112264,Kreuzung,872,Sie parkten länger als 3 Stunden weniger als 5 Meter vor der <Kreuzung/Einmündung>.
+114000,Sonstiges,840,"Sie verließen Ihr Kraftfahrzeug, ohne es gegen unbefugte Benutzung zu sichern *)."
+112665,Zweite Reihe,832,Sie parkten unzulässig in der zweiten Reihe und behinderten +) dadurch Andere.
+142223,Sonstiges,828,Sie parkten auf einem Gehweg entgegen der durch Zeichen 315 vorgeschriebenen Aufstellungsart und behinderten +) dadurch Andere.
+112460,Zweite Reihe,821,Sie hielten unzulässig in der zweiten Reihe.
+141795,Geh- und Radweg,786,Sie parkten auf einem Geh- und Radweg (Zeichen <240/241>) und behinderten +) dadurch Andere.
+142264,Sonstiges,771,"Sie parkten länger als 3 Stunden auf einem Parkplatz (Zeichen 314), obwohl dies durch Zusatzzeichen *) für Sie verboten war."
+142202,Sonstiges,769,"Sie parkten bei Zeichen 315 auf dem Gehweg, obwohl dies durch Zusatzzeichen *) für Sie verboten war."
+113181.C,Parkschein,728,"Sie parkten <an einer nicht funktionsfähigen Parkuhr/im Bereich eines nicht funktionsfähigen Parkscheinautomaten>, ohne eine Parkscheibe (Bild 318) von außen gut lesbar im oder am Fahrzeug angebracht zu haben - länger als 30 Minuten."
+141818,Taxistand und Busspur,724,Sie parkten in einem Abstand von weniger als 15 Metern von einem Haltestellenschild (Zeichen 224) und behinderten +) dadurch Andere.
+112275,Kreuzung,716,Sie parkten länger als 3 Stunden weniger als 5 Meter hinter der <Kreuzung/Einmündung> und behinderten +) dadurch Andere.
+936021,Code nicht im Katalog,688,
+910621,Code nicht im Katalog,677,
+141421,Sonstiges,658,Sie parkten innerhalb einer Grenzmarkierung (Zeichen 299) für ein Parkverbot im Bereich <einer Haltestelle (Zeichen 224)/eines Bussonderfahrstreifens (Zeichen 245)>.
+113182.C,Parkschein,648,"Sie parkten <an einer nicht funktionsfähigen Parkuhr/im Bereich eines nicht funktionsfähigen Parkscheinautomaten>, ohne eine Parkscheibe (Bild 318) von außen gut lesbar im oder am Fahrzeug angebracht zu haben - länger als 1 Stunde."
+101024,Sonstiges,627,"Sie stellten das Fahrzeug so ab, dass ein anderes Fahrzeug nicht wegfahren konnte."
+112675,Radweg,607,Sie parkten auf einem unbeschilderten Radweg und behinderten +) dadurch Andere.
+112265,Kreuzung,577,Sie parkten länger als 3 Stunden weniger als 5 Meter vor der <Kreuzung/Einmündung> und behinderten +) dadurch Andere.
+141344,Sonstiges,572,Sie parkten länger als 1 Stunde auf einem durch Richtungspfeile (Zeichen 297) gekennzeichneten Fahrbahnteil.
+141432,Sonstiges,560,Sie parkten verbotswidrig innerhalb des Kreisverkehrs (Zeichen 215) auf der Fahrbahn.
+141828,Sonstiges,545,Sie parkten auf einem Bussonderfahrstreifen (Zeichen 245) und behinderten +) dadurch Andere.
+900421,Code nicht im Katalog,530,
+141385,Taxistand und Busspur,518,Sie parkten verbotswidrig länger als 1 Stunde im Bereich eines Taxenstandes (Zeichen 229) und behinderten +) dadurch den Taxenverkehr.
+930321,Code nicht im Katalog,515,
+141124,Radweg,513,"Sie parkten auf einer Fahrradstraße (Zeichen 244.1, 244.2)."
+112666,Zweite Reihe,502,Sie parkten länger als 15 Minuten unzulässig in der zweiten Reihe.
+113184.C,Parkschein,491,"Sie parkten <an einer nicht funktionsfähigen Parkuhr/im Bereich eines nicht funktionsfähigen Parkscheinautomaten>, ohne eine Parkscheibe (Bild 318) von außen gut lesbar im oder am Fahrzeug angebracht zu haben - länger als 3 Stunden."
+141109.B,Gehweg,490,"Sie parkten länger als 3 Stunden in einem Fußgängerbereich, der durch Zeichen <239/242.1, 242.2/250> gesperrt war."
+112044,Sonstiges,488,Sie parkten länger als 1 Stunde verbotswidrig auf <der linken Fahrbahnseite/dem linken Seitenstreifen>.
+112415,Zweite Reihe,455,Sie parkten länger als 15 Minuten unzulässig in der zweiten Reihe und behinderten +) dadurch Andere.
+142253.A,Bewohnerparkplatz,454,"Sie parkten auf einem Sonderparkplatz für Bewohner (Zeichen <314/315>) mit Zusatzzeichen für ""Bewohner mit besonderem Parkausweis"" und behinderten +) dadurch Andere. Ein besonderer Parkausweis lag nicht gut lesbar aus."
+141292,Fußgängerüberweg,451,Sie parkten auf einem Fußgängerüberweg.
+112114,Sonstiges,432,Sie parkten länger als 1 Stunde im Bereich einer scharfen Kurve.
+112375,Sonstiges,428,Sie parkten länger als 3 Stunden vor einer Bordsteinabsenkung und behinderten +) dadurch Andere.
+112043,Sonstiges,426,Sie parkten verbotswidrig auf <der linken Fahrbahnseite/dem linken Seitenstreifen> und behinderten +) dadurch Andere.
+141056.B,Feuerwehrzufahrt,423,Sie parkten verbotswidrig im Bereich <einer Feuerwehranfahrtszone/ einer Feuerwehrzufahrt/eines Rettungsweges> (Zeichen 283 mit Zusatzzeichen).
+113183.C,Parkschein,422,"Sie parkten <an einer nicht funktionsfähigen Parkuhr/im Bereich eines nicht funktionsfähigen Parkscheinautomaten>, ohne eine Parkscheibe (Bild 318) von außen gut lesbar im oder am Fahrzeug angebracht zu haben - länger als 2 Stunden."
+112322,Sonstiges,419,"Sie parkten auf einem Gehweg, auf dem das Parken erlaubt ist, verbotswidrig über einem Schachtdeckel oder sonstigen Verschluss."
+142278.B,Schwerbehindertenparkplatz,419,"Sie parkten auf einem Sonderparkplatz für Schwerbehinderte mit außergewöhnlicher Gehbehinderung, beidseitiger Amelie oder Phokomelie, mit vergleichbaren Funktionseinschränkungen sowie für blinde Menschen (Zeichen <314/315> und Zusatzzeichen mit Rollstuhlfahrersinnbild). Ein besonderer Parkausweis lag nicht gut lesbar aus."
+141202,Taxistand und Busspur,416,Sie benutzten verbotswidrig einen Sonderfahrstreifen (Zeichen 245) für Omnibusse oder Taxen.
+927621,Code nicht im Katalog,416,
+925121,Code nicht im Katalog,404,
+141022,Radweg,397,"Sie parkten auf einer Fahrradstraße (Zeichen 244.1, 244.2)."
+112044.A,Sonstiges,395,Sie parkten länger als 1 Stunde verbotswidrig auf <der linken Fahrbahnseite/dem linken Seitenstreifen>.
+141125,Sonstiges,395,Sie parkten auf einem Bussonderfahrstreifen (Zeichen 245).
+130618,Sonstiges,392,Sie verursachten bei der Benutzung des Fahrzeuges vermeidbare Abgasbelästigungen.
+141332,Sonstiges,391,Sie parkten links von einer Fahrbahnbegrenzung (Zeichen 295).
+141414,Sonstiges,391,"Sie parkten länger als 3 Stunden, obwohl zwischen Ihrem Fahrzeug und der Fahrstreifenbegrenzung (Zeichen <295/296>) ein Abstand von weniger als 3 Metern verblieb."
+112274.B,Kreuzung,381,Sie parkten länger als 3 Stunden weniger als 5 Meter hinter der <Kreuzung/Einmündung>.
+141050.B,Feuerwehrzufahrt,379,Sie hielten verbotswidrig im Bereich <einer Feuerwehranfahrtszone/ einer Feuerwehrzufahrt/eines Rettungsweges> (Zeichen 283 mit Zusatzzeichen).
+112433,Sonstiges,374,Sie parkten bei zulässigem Gehwegparken (Zeichen 315) nicht auf dem Gehweg und behinderten +) dadurch Andere.
+937521,Code nicht im Katalog,366,
+112303,Sonstiges,358,Sie parkten auf einer schmalen Fahrbahn gegenüber einer Grundstücksein- bzw. -ausfahrt und behinderten +) dadurch Andere.
+141304,Fußgängerüberweg,356,Sie parkten länger als 1 Stunde in einem Abstand von weniger als 5 Metern vor einem Fußgängerüberweg.
+141380,Taxistand und Busspur,356,Sie hielten verbotswidrig im Bereich eines Taxenstandes (Zeichen 229).
+112374,Sonstiges,354,Sie parkten länger als 3 Stunden vor einer Bordsteinabsenkung.
+141785,Geh- und Radweg,354,"Sie parkten <auf dem Gehweg/auf dem gemeinsamen Geh- und Radweg/ auf dem Gehweg eines getrennten Rad- und Gehwegs/im Bereich einer Fußgängerzone>, der durch Zeichen <239/240/241/242.1> gesperrt war und behinderten +) dadurch Andere."
+112105,Sonstiges,341,Sie parkten länger als 1 Stunde an einer <engen/unübersichtlichen> Straßenstelle und behinderten +) dadurch den fließenden Verkehr.
+141305,Fußgängerüberweg,324,Sie parkten länger als 1 Stunde in einem Abstand von weniger als 5 Metern vor einem Fußgängerüberweg und behinderten +) dadurch Andere.
+900821,Code nicht im Katalog,319,
+141393,Haltverbot,313,"Sie parkten im eingeschränkten Haltverbot <(Zeichen 286)/ (Zeichen 290.1, 290.2)> mit Zusatzzeichen ""Bewohner mit Parkausweis frei"" und behinderten +) dadurch Andere. Ein besonderer Parkausweis lag nicht gut lesbar aus."
+112434,Sonstiges,312,Sie parkten länger als 1 Stunde bei zulässigem Gehwegparken (Zeichen 315) nicht auf dem Gehweg.
+112494,Sonstiges,312,Sie parkten bei zulässigem Gehwegparken (Zeichen 315) in der Einbahnstraße nicht auf dem Gehweg.
+141786,Geh- und Radweg,312,Sie parkten länger als 3 Stunden <auf dem Gehweg/auf dem gemeinsamen Geh- und Radweg/auf dem Gehweg eines getrennten Rad- und Gehwegs/ im Bereich einer Fußgängerzone> der durch Zeichen 239/240/241/ 242.1 **) gesperrt war.
+112661,Zweite Reihe,311,Sie hielten unzulässig in der zweiten Reihe und behinderten +) dadurch Andere.
+141415,Sonstiges,300,"Sie parkten länger als 3 Stunden, obwohl zwischen Ihrem Fahrzeug und der Fahrstreifenbegrenzung (Zeichen <295/296>) ein Abstand von weniger als 3 Metern verblieb, und behinderten +) dadurch Andere."
+141115.A,Geh- und Radweg,299,Sie parkten länger als 1 Stunde auf einem Geh- und Radweg (Zeichen <240/241>).
+141340,Sonstiges,298,Sie hielten auf einem durch Richtungspfeile (Zeichen 297) gekennzeichneten Fahrbahnteil.
+928221,Code nicht im Katalog,293,
+141414.A,Sonstiges,292,"Sie parkten länger als 3 Stunden, obwohl zwischen Ihrem Fahrzeug und der Fahrstreifenbegrenzung (Zeichen <295/296>) ein Abstand von weniger als 3 Metern verblieb."
+112275.B,Kreuzung,285,Sie parkten länger als 3 Stunden weniger als 5 Meter hinter der <Kreuzung/Einmündung> und behinderten +) dadurch Andere.
+112266,Radweg,279,"Sie parkten weniger als 8 Meter vor der <Kreuzung/Einmündung>, obwohl in Fahrtrichtung rechts neben der Fahrbahn ein Radweg baulich angelegt ist."
+142214,Sonstiges,278,"Sie parkten länger als 3 Stunden auf einem Gehweg, der durch Zeichen 315 für Fahrzeuge bis zu 2,8 t zum Gehwegparken freigegeben war, obwohl Ihr Fahrzeug mehr als 2,8 t zulässige Gesamtmasse hat."
+112104,Sonstiges,273,Sie parkten länger als 1 Stunde an einer <engen/unübersichtlichen> Straßenstelle.
+141070,Radweg,262,Sie hielten auf einem <Radweg/Radfahrstreifen> (Zeichen 237).
+112060,Sonstiges,261,Sie hielten nicht am rechten Fahrbahnrand.
+141104,Radweg,260,Sie parkten länger als 1 Stunde auf einem Radweg (Zeichen 237) und behinderten +) dadurch Andere.
+141394,Haltverbot,260,"Sie parkten länger als 1 Stunde im eingeschränkten Haltverbot <(Zeichen 286)/(Zeichen 290.1, 290.2)> mit Zusatzzeichen ""Bewohner mit Parkausweis frei"". Ein besonderer Parkausweis lag nicht gut lesbar aus."
+112043.A,Sonstiges,257,Sie parkten verbotswidrig auf <der linken Fahrbahnseite/dem linken Seitenstreifen> und behinderten +) dadurch Andere.
+141000,Radweg,254,Sie hielten auf einem Radweg (Zeichen 237).
+113160.B,Parkschein,253,Sie überschritten <an einer nicht funktionsfähigen Parkuhr/im Bereich eines nicht funktionsfähigen Parkscheinautomaten> bei Verwendung einer Parkscheibe (Bild 318) die zulässige Höchstparkdauer.
+112065,Sonstiges,249,Sie parkten länger als 1 Stunde nicht am rechten Fahrbahnrand und behinderten +) dadurch Andere.
+141115,Geh- und Radweg,244,Sie parkten länger als 1 Stunde auf einem Geh- und Radweg (Zeichen <240/241>).
+112686,Sonstiges,242,Sie parkten länger als 1 Stunde bei zulässigem Gehwegparken (Zeichen 315) nicht auf dem rechten Gehweg.
+112274.A,Kreuzung,240,Sie parkten länger als 3 Stunden weniger als 5 Meter hinter der <Kreuzung/Einmündung>.
+112294,Sonstiges,240,Sie parkten länger als 3 Stunden im Bereich einer Grundstücksein- bzw. -ausfahrt.
+113181,Parkschein,240,"Sie parkten <an einer nicht funktionsfähigen Parkuhr/im Bereich eines nicht funktionsfähigen Parkscheinautomaten>, ohne eine Parkscheibe (Bild 318) von außen gut lesbar im oder am Fahrzeug angebracht zu haben - länger als 30 Minuten."
+141115.B,Geh- und Radweg,240,Sie parkten länger als 1 Stunde auf einem Geh- und Radweg (Zeichen <240/241>).
+113182,Parkschein,231,"Sie parkten <an einer nicht funktionsfähigen Parkuhr/im Bereich eines nicht funktionsfähigen Parkscheinautomaten>, ohne eine Parkscheibe (Bild 318) von außen gut lesbar im oder am Fahrzeug angebracht zu haben - länger als 1 Stunde."
+970421,Code nicht im Katalog,228,
+112044.B,Sonstiges,225,Sie parkten länger als 1 Stunde verbotswidrig auf <der linken Fahrbahnseite/dem linken Seitenstreifen>.
+112685,Sonstiges,222,Sie parkten bei zulässigem Gehwegparken (Zeichen 315) nicht auf dem rechten Gehweg und behinderten +) dadurch Andere.
+931221,Code nicht im Katalog,219,
+142107,Verkehrsberuhigter Bereich,217,"Sie parkten in einem verkehrsberuhigten Bereich (Zeichen 325.1, 325.2) verbotswidrig außerhalb der zum Parken gekennzeichneten Flächen länger als 3 Stunden und behinderten +) dadurch Andere."
+142242,Sonstiges,216,Sie parkten außerhalb einer geschlossenen Ortschaft auf einer Vorfahrtstraße (Zeichen 306).
+141415.A,Sonstiges,214,"Sie parkten länger als 3 Stunden, obwohl zwischen Ihrem Fahrzeug und der Fahrstreifenbegrenzung (Zeichen <295/296>) ein Abstand von weniger als 3 Metern verblieb, und behinderten +) dadurch Andere."
+112264.B,Kreuzung,211,Sie parkten länger als 3 Stunden weniger als 5 Meter vor der <Kreuzung/Einmündung>.
+141109,Gehweg,211,"Sie parkten länger als 3 Stunden in einem Fußgängerbereich, der durch Zeichen <239/242.1, 242.2/250> gesperrt war."
+936221,Code nicht im Katalog,206,
+142672,Radweg,202,Sie hielten verbotswidrig auf einem Schutzstreifen für den Radverkehr (Zeichen 340) und gefährdeten +) dadurch Andere.
+113202.B,Parkschein,201,"Sie parkten <an einer nicht funktionsfähigen Parkuhr/im Bereich eines nicht funktionsfähigen Parkscheinautomaten>, ohne die Parkscheibe (Bild 318) richtig eingestellt zu haben - länger als 1 Stunde."
+142224,Sonstiges,201,Sie parkten länger als 3 Stunden auf einem Gehweg entgegen der durch Zeichen 315 vorgeschriebenen Aufstellungsart.
+112265.B,Kreuzung,200,Sie parkten länger als 3 Stunden weniger als 5 Meter vor der <Kreuzung/Einmündung> und behinderten +) dadurch Andere.
+141001,Radweg,192,Sie hielten auf einem Radweg (Zeichen 237) und behinderten +) dadurch Andere.
+113201.B,Parkschein,189,"Sie parkten <an einer nicht funktionsfähigen Parkuhr/im Bereich eines nicht funktionsfähigen Parkscheinautomaten>, ohne die Parkscheibe (Bild 318) richtig eingestellt zu haben - länger als 30 Minuten."
+112295,Sonstiges,186,Sie parkten länger als 3 Stunden im Bereich einer Grundstücksein- bzw. -ausfahrt und behinderten +) dadurch Andere.
+112275.A,Kreuzung,183,Sie parkten länger als 3 Stunden weniger als 5 Meter hinter der <Kreuzung/Einmündung> und behinderten +) dadurch Andere.
+141345,Sonstiges,183,Sie parkten länger als 1 Stunde auf einem durch Richtungspfeile (Zeichen 297) gekennzeichneten Fahrbahnteil und behinderten +) dadurch Andere.
+112102.B,Sonstiges,180,Sie parkten an einer <engen/unübersichtlichen> Straßenstelle.
+112105.A,Sonstiges,179,Sie parkten länger als 1 Stunde an einer <engen/unübersichtlichen> Straßenstelle und behinderten +) dadurch den fließenden Verkehr.
+141163.B,Geh- und Radweg,178,"Sie befuhren mit einem Kraftfahrzeug den <Gehweg/gemeinsamen Geh- und Radweg/Gehweg eines getrennten Rad- und Gehwegs/Bereich einer Fußgängerzone>, obwohl dieser für Sie durch Zeichen <239/240/241/ 242.1> gesperrt war."
+141300,Fußgängerüberweg,175,Sie hielten in einem Abstand von weniger als 5 Metern vor einem Fußgängerüberweg.
+141116.A,Geh- und Radweg,174,Sie parkten länger als 1 Stunde auf einem Geh- und Radweg (Zeichen <240/241>) und behinderten +) dadurch Andere.
+112030,Sonstiges,172,Sie parkten verbotenerweise auf <der Verkehrsinsel/dem Grünstreifen>.
+112264.A,Kreuzung,172,Sie parkten länger als 3 Stunden weniger als 5 Meter vor der <Kreuzung/Einmündung>.
+141027,Sonstiges,166,Sie parkten innerhalb einer Grenzmarkierung (Zeichen 299) für ein Parkverbot und behinderten +) dadurch Andere.
+943321,Code nicht im Katalog,166,
+112104.A,Sonstiges,162,Sie parkten länger als 1 Stunde an einer <engen/unübersichtlichen> Straßenstelle.
+141090,Geh- und Radweg,162,Sie hielten auf einem Geh- und Radweg (Zeichen <240/241>).
+141442,Sonstiges,157,Sie parkten auf einem Reitweg (Zeichen 238).
+113183,Parkschein,153,"Sie parkten <an einer nicht funktionsfähigen Parkuhr/im Bereich eines nicht funktionsfähigen Parkscheinautomaten>, ohne eine Parkscheibe (Bild 318) von außen gut lesbar im oder am Fahrzeug angebracht zu haben - länger als 2 Stunden."
+141185,Sonstiges,153,Sie beachteten als Kraftfahrzeugführer nicht das bestehende Verbot der Einfahrt (Zeichen 267).
+113160,Parkschein,151,Sie überschritten <an einer nicht funktionsfähigen Parkuhr/im Bereich eines nicht funktionsfähigen Parkscheinautomaten> bei Verwendung einer Parkscheibe (Bild 318) die zulässige Höchstparkdauer.
+112265.A,Kreuzung,150,Sie parkten länger als 3 Stunden weniger als 5 Meter vor der <Kreuzung/Einmündung> und behinderten +) dadurch Andere.
+141071,Radweg,144,Sie hielten auf einem <Radweg/Radfahrstreifen> (Zeichen 237) und behinderten +) dadurch Andere.
+112070,Radweg,138,Sie hielten auf einem unbeschilderten Radweg.
+112667,Zweite Reihe,138,Sie parkten länger als 15 Minuten unzulässig in der zweiten Reihe und behinderten +) dadurch Andere.
+112115,Sonstiges,137,Sie parkten länger als 1 Stunde im Bereich einer scharfen Kurve und behinderten +) dadurch den fließenden Verkehr.
+112283,Sonstiges,137,Sie parkten verbotswidrig und verhinderten dadurch die Benutzung gekennzeichneter Parkflächen und behinderten +) dadurch Andere.
+141796,Geh- und Radweg,136,Sie parkten länger als 1 Stunde auf einem Geh- und Radweg (Zeichen <240/241>).
+141103,Radweg,135,Sie parkten länger als 1 Stunde auf einem Radweg (Zeichen 237).
+113184,Parkschein,132,"Sie parkten <an einer nicht funktionsfähigen Parkuhr/im Bereich eines nicht funktionsfähigen Parkscheinautomaten>, ohne eine Parkscheibe (Bild 318) von außen gut lesbar im oder am Fahrzeug angebracht zu haben - länger als 3 Stunden."
+141404,Taxistand und Busspur,130,Sie parkten länger als 3 Stunden in einem Abstand von weniger als 15 Metern von einem Haltestellenschild (Zeichen 224).
+112445,Radweg,125,Sie parkten länger als 1 Stunde auf einem unbeschilderten Radweg und behinderten +) dadurch Andere.
+113203.B,Parkschein,123,"Sie parkten <an einer nicht funktionsfähigen Parkuhr/im Bereich eines nicht funktionsfähigen Parkscheinautomaten>, ohne die Parkscheibe (Bild 318) richtig eingestellt zu haben - länger als 2 Stunden."
+141412.B,Sonstiges,123,"Sie parkten, obwohl zwischen Ihrem Fahrzeug und der Fahrstreifenbegrenzung (Zeichen <295/296>) ein Abstand von weniger als 3 Metern verblieb."
+911121,Code nicht im Katalog,123,
+141116.B,Geh- und Radweg,122,Sie parkten länger als 1 Stunde auf einem Geh- und Radweg (Zeichen <240/241>) und behinderten +) dadurch Andere.
+112304,Sonstiges,119,Sie parkten länger als 3 Stunden auf einer schmalen Fahrbahn gegenüber einer Grundstücksein- bzw. -ausfahrt.
+113204.B,Parkschein,116,"Sie parkten <an einer nicht funktionsfähigen Parkuhr/im Bereich eines nicht funktionsfähigen Parkscheinautomaten>, ohne die Parkscheibe (Bild 318) richtig eingestellt zu haben - länger als 3 Stunden."
+142255,Bewohnerparkplatz,116,"Sie parkten länger als 3 Stunden auf einem Sonderparkplatz für Bewohner (Zeichen <314/315>) mit Zusatzzeichen für ""Bewohner mit besonderem Parkausweis"" und behinderten +) dadurch Andere. Ein besonderer Parkausweis lag nicht gut lesbar aus."
+113202,Parkschein,112,"Sie parkten <an einer nicht funktionsfähigen Parkuhr/im Bereich eines nicht funktionsfähigen Parkscheinautomaten>, ohne die Parkscheibe (Bild 318) richtig eingestellt zu haben - länger als 1 Stunde."
+910221,Code nicht im Katalog,110,
+112081,Radweg,109,Sie hielten auf einem unbeschilderten Radweg und behinderten +) dadurch Andere.
+141423,Sonstiges,107,Sie parkten innerhalb einer Grenzmarkierung (Zeichen 299) für ein Parkverbot und behinderten +) dadurch Andere.
+141042,Sonstiges,104,"Sie parkten auf einem Gehweg, der durch Parkflächenmarkierung zum Gehwegparken freigegeben war, obwohl Ihr Fahrzeug mehr als 2,8 t zulässige Gesamtmasse hat."
+141050.A,Feuerwehrzufahrt,102,Sie hielten verbotswidrig im Bereich <einer Feuerwehranfahrtszone/ einer Feuerwehrzufahrt/eines Rettungsweges> (Zeichen 283 mit Zusatzzeichen).
+141333,Sonstiges,100,Sie parkten links von einer Fahrbahnbegrenzung (Zeichen 295) und behinderten +) dadurch Andere.
+112267,Radweg,87,"Sie parkten weniger als 8 Meter vor der <Kreuzung/Einmündung>, obwohl in Fahrtrichtung rechts neben der Fahrbahn ein Radweg baulich angelegt ist und behinderten +) dadurch Andere."
+112429,Sonstiges,87,Sie parkten im Fahrraum von Schienenfahrzeugen und behinderten +) dadurch Andere.
+141291,Fußgängerüberweg,87,Sie hielten auf einem Fußgängerüberweg und behinderten +) dadurch Andere.
+,Code nicht im Katalog,86,
+141301,Fußgängerüberweg,85,Sie hielten in einem Abstand von weniger als 5 Metern vor einem Fußgängerüberweg und behinderten +) dadurch Andere.
+141353,Haltverbot,84,Sie parkten innerhalb einer Grenzmarkierung (Zeichen 299) für ein Haltverbot und behinderten +) dadurch Andere.
+970221,Code nicht im Katalog,84,
+928321,Code nicht im Katalog,83,
+113201,Parkschein,81,"Sie parkten <an einer nicht funktionsfähigen Parkuhr/im Bereich eines nicht funktionsfähigen Parkscheinautomaten>, ohne die Parkscheibe (Bild 318) richtig eingestellt zu haben - länger als 30 Minuten."
+112456,Sonstiges,80,Sie <hielten/parkten> nicht Platz sparend.
+142274,Radweg,80,Sie parkten verbotswidrig länger als 3 Stunden auf einem Schutzstreifen für den Radverkehr (Zeichen 340).
+970321,Code nicht im Katalog,80,
+112444,Radweg,78,Sie parkten länger als 1 Stunde auf einem unbeschilderten Radweg.
+141107.B,Gehweg,78,"Sie parkten in einem Fußgängerbereich, der durch Zeichen <239/242.1, 242.2/250> gesperrt war und behinderten +) dadurch Andere."
+112284,Sonstiges,77,Sie parkten länger als 3 Stunden verbotswidrig und verhinderten dadurch die Benutzung gekennzeichneter Parkflächen.
+113152,Parkschein,76,"Sie parkten im Bereich eines Parkscheinautomaten, ohne den Parkschein von außen gut lesbar im oder am Fahrzeug angebracht zu haben - länger als 1 Stunde."
+113204,Parkschein,75,"Sie parkten <an einer nicht funktionsfähigen Parkuhr/im Bereich eines nicht funktionsfähigen Parkscheinautomaten>, ohne die Parkscheibe (Bild 318) richtig eingestellt zu haben - länger als 3 Stunden."
+141050,Feuerwehrzufahrt,75,Sie hielten verbotswidrig im Bereich <einer Feuerwehranfahrtszone/ einer Feuerwehrzufahrt/eines Rettungsweges> (Zeichen 283 mit Zusatzzeichen).
+141341,Sonstiges,75,Sie hielten auf einem durch Richtungspfeile (Zeichen 297) gekennzeichneten Fahrbahnteil und behinderten +) dadurch Andere.
+112658,Gehweg,74,Sie parkten verbotswidrig auf dem Gehweg und gefährdeten +) dadurch Andere.
+141778,Radweg,74,Sie parkten auf einem <Radweg/Radfahrstreifen> (Zeichen 237) und gefährdeten +) dadurch Andere.
+112678,Radweg,73,Sie parkten auf einem unbeschilderten Radweg und gefährdeten +) dadurch Andere
+113151,Parkschein,73,"Sie parkten im Bereich eines Parkscheinautomaten, ohne den Parkschein von außen gut lesbar im oder am Fahrzeug angebracht zu haben - länger als 30 Minuten."
+141821,Taxistand und Busspur,72,Sie parkten länger als 3 Stunden in einem Abstand von weniger als 15 Metern von einem Haltestellenschild (Zeichen 224).
+920321,Code nicht im Katalog,72,
+141116,Geh- und Radweg,70,Sie parkten länger als 1 Stunde auf einem Geh- und Radweg (Zeichen <240/241>) und behinderten +) dadurch Andere.
+112101,Sonstiges,69,Sie hielten an einer <engen/unübersichtlichen> Straßenstelle und behinderten +) dadurch den fließenden Verkehr.
+113154,Parkschein,69,"Sie parkten im Bereich eines Parkscheinautomaten, ohne den Parkschein von außen gut lesbar im oder am Fahrzeug angebracht zu haben - länger als 3 Stunden."
+141842,Sonstiges,69,Sie parkten innerhalb einer Grenzmarkierung (Zeichen 299) für ein Parkverbot im Bereich <einer Haltestelle (Zeichen 224)/eines Bussonderfahrstreifens (Zeichen 245)> und behinderten +) dadurch Andere.
+141413.B,Sonstiges,68,"Sie parkten, obwohl zwischen Ihrem Fahrzeug und der Fahrstreifenbegrenzung (Zeichen <295/296>) ein Abstand von weniger als 3 Metern verblieb, und behinderten +) dadurch Andere."
+970021,Code nicht im Katalog,68,
+112061,Sonstiges,67,Sie hielten nicht am rechten Fahrbahnrand und behinderten +) dadurch Andere.
+141062.C,Sonstiges,67,"Sie parkten in einem Verkehrsbereich, der durch Zeichen <250/251/253/255/260> gesperrt war."
+112323,Sonstiges,66,"Sie parkten auf einem Gehweg, auf dem das Parken erlaubt ist, verbotswidrig über einem Schachtdeckel oder sonstigen Verschluss und behinderten +) dadurch Andere."
+116136,Sonstiges,66,Sie schalteten missbräuchlich das Warnblinklicht ein.
+141295,Fußgängerüberweg,66,Sie parkten länger als 1 Stunde auf einem Fußgängerüberweg und behinderten +) dadurch Andere.
+113203,Parkschein,64,"Sie parkten <an einer nicht funktionsfähigen Parkuhr/im Bereich eines nicht funktionsfähigen Parkscheinautomaten>, ohne die Parkscheibe (Bild 318) richtig eingestellt zu haben - länger als 2 Stunden."
+112600,Sonstiges,63,Sie parkten an einer <engen/unübersichtlichen> Straßenstelle. Bei der vorhandenen Restfahrbahnbreite war eine Durchfahrt für Rettungsfahrzeuge im Einsatz nicht mehr gewährleistet.
+141354,Haltverbot,63,Sie parkten länger als 1 Stunde innerhalb einer Grenzmarkierung (Zeichen 299) für ein Haltverbot.
+142254.A,Bewohnerparkplatz,63,"Sie parkten länger als 3 Stunden auf einem Sonderparkplatz für Bewohner (Zeichen <314/315>) mit Zusatzzeichen für ""Bewohner mit besonderem Parkausweis"". Ein besonderer Parkausweis lag nicht gut lesbar aus."
+142265,Sonstiges,62,"Sie parkten länger als 3 Stunden auf einem Parkplatz (Zeichen 314), obwohl dies durch Zusatzzeichen *) für Sie verboten war, und behinderten +) dadurch Andere."
+112426,Sonstiges,61,Sie hielten im Fahrraum von Schienenfahrzeugen.
+141082,Sonstiges,61,"Sie parkten in einem Verkehrsbereich, der für Sie durch Zeichen <262/263/264/265/266/267> gesperrt war."
+141290,Fußgängerüberweg,61,Sie hielten auf einem Fußgängerüberweg.
+141819,Taxistand und Busspur,60,Sie parkten in einem Abstand von weniger als 15 Metern von einem Haltestellenschild (Zeichen 224) und gefährdeten +) dadurch Andere.
+112676,Radweg,59,Sie parkten länger als 1 Stunde auf einem unbeschilderten Radweg.
+141028,Sonstiges,59,Sie parkten länger als 3 Stunden innerhalb einer Grenzmarkierung (Zeichen 299) für ein Parkverbot.
+141381,Taxistand und Busspur,58,Sie hielten verbotswidrig im Bereich eines Taxenstandes (Zeichen 229) und behinderten +) dadurch den Taxenverkehr.
+112071,Radweg,57,Sie hielten auf einem unbeschilderten Radweg und behinderten +) dadurch Andere.
+112552,Gehweg,57,Sie hielten verbotswidrig auf dem Gehweg und gefährdeten +) dadurch Andere.
+932921,Code nicht im Katalog,57,
+142204,Sonstiges,56,"Sie parkten bei Zeichen 315 länger als 3 Stunden auf dem Gehweg, obwohl dies durch Zusatzzeichen *) für Sie verboten war."
+112396,Sonstiges,55,"Sie parkten Ihr Kraftfahrzeug mit einer zulässigen Gesamtmasse von mehr als 7,5 t regelmäßig in einem besonderen Gebiet *), obwohl dies für diese Zeit verboten war."
+141119,Haltverbot,55,"Sie parkten im eingeschränkten Haltverbot für eine Zone (Zeichen 290.1, 290.2) und behinderten +) dadurch Andere."
+141330,Sonstiges,55,Sie hielten links von einer Fahrbahnbegrenzung (Zeichen 295).
+141777,Radweg,54,Sie parkten länger als 1 Stunde auf einem <Radweg/Radfahrstreifen> (Zeichen 237) und behinderten +) dadurch Andere.
+141797,Geh- und Radweg,54,Sie parkten länger als 1 Stunde auf einem Geh- und Radweg (Zeichen <240/241>) und behinderten +) dadurch Andere.
+113162.B,Parkschein,52,Sie überschritten <an einer nicht funktionsfähigen Parkuhr/im Bereich eines nicht funktionsfähigen Parkscheinautomaten> bei Verwendung einer Parkscheibe (Bild 318) die zulässige Höchstparkdauer - länger als 1 Stunde.
+112100,Sonstiges,51,Sie hielten an einer <engen/unübersichtlichen> Straßenstelle.
+141056.C,Feuerwehrzufahrt,50,Sie parkten verbotswidrig im Bereich <einer Feuerwehranfahrtszone/ einer Feuerwehrzufahrt/eines Rettungsweges> (Zeichen 283 mit Zusatzzeichen).
+141064.A,Sonstiges,50,"Sie parkten länger als 3 Stunden in einem Verkehrsbereich, der durch Zeichen <250/251/253/255/260> gesperrt war."
+141166,Geh- und Radweg,50,"Sie hielten mit einem Kraftfahrzeug <auf dem Gehweg/auf dem gemeinsamen Geh- und Radweg/auf dem Gehweg eines getrennten Rad- und Gehwegs/im Bereich einer Fußgängerzone>, obwohl dieser für Sie durch Zeichen <239/240/241/242.1> gesperrt war."
+112600.A,Sonstiges,49,Sie parkten an einer <engen/unübersichtlichen> Straßenstelle. Bei der vorhandenen Restfahrbahnbreite war eine Durchfahrt für Rettungsfahrzeuge im Einsatz nicht mehr gewährleistet.
+141798,Geh- und Radweg,49,Sie parkten auf einem Geh- und Radweg (Zeichen <240/241>) und gefährdeten +) dadurch Andere.
+142225,Sonstiges,48,Sie parkten länger als 3 Stunden auf einem Gehweg entgegen der durch Zeichen 315 vorgeschriebenen Aufstellungsart und behinderten +) dadurch Andere.
+911021,Code nicht im Katalog,48,
+112045,Sonstiges,47,Sie parkten länger als 1 Stunde verbotswidrig auf <der linken Fahrbahnseite/dem linken Seitenstreifen> und behinderten +) dadurch Andere.
+141107,Gehweg,47,"Sie parkten in einem Fußgängerbereich, der durch Zeichen <239/242.1, 242.2/250> gesperrt war und behinderten +) dadurch Andere."
+112677,Radweg,46,Sie parkten länger als 1 Stunde auf einem unbeschilderten Radweg und behinderten +) dadurch Andere.
+141405,Taxistand und Busspur,46,Sie parkten länger als 3 Stunden in einem Abstand von weniger als 15 Metern von einem Haltestellenschild (Zeichen 224) und behinderten +) dadurch Andere.
+927721,Code nicht im Katalog,46,
+112668,Zweite Reihe,44,Sie parkten unzulässig in der zweiten Reihe und gefährdeten +) dadurch Andere.
+141424,Sonstiges,44,Sie parkten länger als 3 Stunden innerhalb einer Grenzmarkierung (Zeichen 299) für ein Parkverbot.
+141004.B,Geh- und Radweg,43,Sie hielten auf einem Geh- und Radweg (Zeichen <240/241>) und behinderten +) dadurch Andere.
+141064.E,Sonstiges,42,"Sie parkten länger als 3 Stunden in einem Verkehrsbereich, der durch Zeichen <250/251/253/255/260> gesperrt war."
+112101.A,Sonstiges,41,Sie hielten an einer <engen/unübersichtlichen> Straßenstelle und behinderten +) dadurch den fließenden Verkehr.
+142203,Sonstiges,41,"Sie parkten bei Zeichen 315 auf dem Gehweg, obwohl dies durch Zusatzzeichen *) für Sie verboten war, und behinderten +) dadurch Andere."
+141091,Geh- und Radweg,40,Sie hielten auf einem Geh- und Radweg (Zeichen <240/241>) und behinderten +) dadurch Andere.
+141433,Sonstiges,40,Sie parkten verbotswidrig innerhalb des Kreisverkehrs (Zeichen 215) auf der Fahrbahn und behinderten +) dadurch Andere.
+112100.A,Sonstiges,39,Sie hielten an einer <engen/unübersichtlichen> Straßenstelle.
+113161.B,Parkschein,39,Sie überschritten <an einer nicht funktionsfähigen Parkuhr/im Bereich eines nicht funktionsfähigen Parkscheinautomaten> bei Verwendung einer Parkscheibe (Bild 318) die zulässige Höchstparkdauer - länger als 30 Minuten.
+970121,Code nicht im Katalog,39,
+112435,Sonstiges,38,Sie parkten länger als 1 Stunde bei zulässigem Gehwegparken (Zeichen 315) nicht auf dem Gehweg und behinderten +) dadurch Andere.
+113153,Parkschein,38,"Sie parkten im Bereich eines Parkscheinautomaten, ohne den Parkschein von außen gut lesbar im oder am Fahrzeug angebracht zu haben - länger als 2 Stunden."
+141120,Sonstiges,38,Sie hielten auf einem Bussonderfahrstreifen (Zeichen 245).
+931121,Code nicht im Katalog,38,
+112662,Zweite Reihe,37,Sie hielten unzulässig in der zweiten Reihe und gefährdeten +) dadurch Andere.
+113284,Sonstiges,37,Sie überschritten bei Zeichen <314/315> mit Zusatzzeichen die zulässige Höchstparkdauer - länger als 3 Stunden.
+141395,Haltverbot,37,"Sie parkten länger als 1 Stunde im eingeschränkten Haltverbot <(Zeichen 286)/(Zeichen 290.1, 290.2)> mit Zusatzzeichen ""Bewohner mit Parkausweis frei"" und behinderten +) dadurch Andere. Ein besonderer Parkausweis lag nicht gut lesbar aus."
+141776,Radweg,37,Sie parkten länger als 1 Stunde auf einem <Radweg/Radfahrstreifen> (Zeichen 237).
+141003.B,Geh- und Radweg,35,Sie hielten auf einem Geh- und Radweg (Zeichen <240/241>).
+141004.A,Geh- und Radweg,35,Sie hielten auf einem Geh- und Radweg (Zeichen <240/241>) und behinderten +) dadurch Andere.
+141350,Haltverbot,35,Sie hielten innerhalb einer Grenzmarkierung (Zeichen 299) für ein Haltverbot.
+141825,Sonstiges,35,Sie hielten auf einem Bussonderfahrstreifen (Zeichen 245) und behinderten +) dadurch Andere.
+141866,Sonstiges,35,"Sie parkten länger als 3 Stunden in einem Verkehrsbereich, der durch Zeichen <250/251/253/255/260> gesperrt war."
+112080,Radweg,34,Sie hielten auf einem unbeschilderten Radweg.
+113280,Sonstiges,34,Sie überschritten bei Zeichen <314/315> mit Zusatzzeichen die zulässige Höchstparkdauer.
+141592,Geh- und Radweg,34,Sie hielten auf einem Geh- und Radweg (Zeichen <240/241>) und gefährdeten +) dadurch Andere.
+142275,Sonstiges,34,Sie parkten verbotswidrig länger als 3 Stunden auf einem Schutzstreifenfür den Radverkehr (Zeichen 340) und behinderten +) dadurch Andere.
+112120,Sonstiges,33,Sie hielten verbotswidrig auf einem Einfädelungsstreifen bzw. auf einem Ausfädelungsstreifen.
+112324,Sonstiges,33,"Sie parkten auf einem Gehweg, auf dem das Parken erlaubt ist, verbotswidrig länger als 3 Stunden über einem Schachtdeckel oder sonstigen Verschluss."
+113163.B,Parkschein,33,Sie überschritten <an einer nicht funktionsfähigen Parkuhr/im Bereich eines nicht funktionsfähigen Parkscheinautomaten> bei Verwendung einer Parkscheibe (Bild 318) die zulässige Höchstparkdauer - länger als 2 Stunden.
+925221,Code nicht im Katalog,33,
+112103.B,Sonstiges,32,Sie parkten an einer <engen/unübersichtlichen> Straßenstelle und behinderten +) dadurch den fließenden Verkehr.
+142253.B,Bewohnerparkplatz,32,"Sie parkten auf einem Sonderparkplatz für Bewohner (Zeichen <314/315>) mit Zusatzzeichen für ""Bewohner mit besonderem Parkausweis"" und behinderten +) dadurch Andere. Ein besonderer Parkausweis lag nicht gut lesbar aus."
+142255.A,Bewohnerparkplatz,32,"Sie parkten länger als 3 Stunden auf einem Sonderparkplatz für Bewohner (Zeichen <314/315>) mit Zusatzzeichen für ""Bewohner mit besonderem Parkausweis"" und behinderten +) dadurch Andere. Ein besonderer Parkausweis lag nicht gut lesbar aus."
+931321,Code nicht im Katalog,32,
+141430,Sonstiges,31,Sie hielten verbotswidrig innerhalb des Kreisverkehrs (Zeichen 215) auf der Fahrbahn.
+141845,Sonstiges,30,Sie parkten länger als 3 Stunden innerhalb einer Grenzmarkierung (Zeichen 299) für ein Parkverbot im Bereich <einer Haltestelle (Zeichen 224)/eines Bussonderfahrstreifens (Zeichen 245)>.
+141431,Sonstiges,29,Sie hielten verbotswidrig innerhalb des Kreisverkehrs (Zeichen 215) auf der Fahrbahn und behinderten +) dadurch Andere.
+912121,Code nicht im Katalog,29,
+112110,Sonstiges,28,Sie hielten im Bereich einer scharfen Kurve.
+112456.B,Sonstiges,28,Sie <hielten/parkten> nicht Platz sparend.
+112040,Sonstiges,27,Sie hielten verbotswidrig auf <der linken Fahrbahnseite/dem linken Seitenstreifen>.
+112618,Sonstiges,26,Sie parkten im Fahrraum von Schienenfahrzeugen und behinderten +) dadurch Andere.
+141122,Haltverbot,26,"Sie parkten länger als 1 Stunde im eingeschränkten Haltverbot für eine Zone (Zeichen 290.1, 290.2) und behinderten +) dadurch Andere."
+118704,Sonstiges,25,Sie parkten auf der <Autobahn/Kraftfahrstraße>.
+141572,Radweg,25,Sie hielten auf einem <Radweg/Radfahrstreifen> (Zeichen 237) und gefährdeten +) dadurch Andere.
+137010,Sonstiges,24,Sie hielten näher als 10 Meter vor einem Lichtzeichen und verdeckten dieses.
+141044,Sonstiges,24,"Sie parkten länger als 1 Stunde auf einem Gehweg, der durch Parkflächenmarkierung zum Gehwegparken freigegeben war, obwohl Ihr Fahrzeug mehr als 2,8 t zulässige Gesamtmasse hat."
+112687,Sonstiges,22,Sie parkten länger als 1 Stunde bei zulässigem Gehwegparken (Zeichen 315) nicht auf dem rechten Gehweg und behinderten +) dadurch Andere.
+112696,Sonstiges,22,Sie parkten länger als 1 Stunde bei zulässigem Gehwegparken (Zeichen 315) in der Einbahnstraße nicht auf dem Gehweg.
+141020,Radweg,22,"Sie hielten auf einer Fahrradstraße (Zeichen 244.1, 244.2)."
+141024,Radweg,22,"Sie parkten länger als 1 Stunde auf einer Fahrradstraße (Zeichen 244.1, 244.2)."
+911621,Code nicht im Katalog,22,
+141334,Sonstiges,21,Sie parkten länger als 1 Stunde links von einer Fahrbahnbegrenzung (Zeichen 295).
+142213,Sonstiges,21,"Sie parkten auf einem Gehweg, der durch Zeichen 315 für Fahrzeuge bis zu 2,8 t zum Gehwegparken freigegeben war, obwohl Ihr Fahrzeug mehr als 2,8 t zulässige Gesamtmasse hat, und behinderten +) dadurch Andere."
+920821,Code nicht im Katalog,21,
+932421,Code nicht im Katalog,21,
+944921,Code nicht im Katalog,21,
+112456.A,Sonstiges,20,Sie <hielten/parkten> nicht Platz sparend.
+141003,Geh- und Radweg,20,Sie hielten auf einem Geh- und Radweg (Zeichen <240/241>).
+112572,Radweg,19,Sie hielten auf einem unbeschilderten Radweg und gefährdeten +) dadurch Andere.
+141526,Radweg,19,"Sie parkten länger als 1 Stunde auf einer Fahrradstraße (Zeichen 244.1, 244.2)."
+113161,Parkschein,18,Sie überschritten <an einer nicht funktionsfähigen Parkuhr/im Bereich eines nicht funktionsfähigen Parkscheinautomaten> bei Verwendung einer Parkscheibe (Bild 318) die zulässige Höchstparkdauer - länger als 30 Minuten.
+113340,Parkschein,18,"Sie parkten im Bereich einer Parkraumbewirtschaftungszone (Zeichen 314.1, 314.2), ohne die durch Zusatzzeichen vorgeschriebene Parkscheibe (Bild 318) von außen gut lesbar im oder am Fahrzeug angebracht zu haben."
+950321,Code nicht im Katalog,18,
+113164.B,Parkschein,17,Sie überschritten <an einer nicht funktionsfähigen Parkuhr/im Bereich eines nicht funktionsfähigen Parkscheinautomaten> bei Verwendung einer Parkscheibe (Bild 318) die zulässige Höchstparkdauer - länger als 3 Stunden.
+141004,Geh- und Radweg,17,Sie hielten auf einem Geh- und Radweg (Zeichen <240/241>) und behinderten +) dadurch Andere.
+141525,Radweg,17,"Sie parkten auf einer Fahrradstraße (Zeichen 244.1, 244.2) und behinderten +) dadurch Andere."
+912721,Code nicht im Katalog,17,
+943221,Code nicht im Katalog,17,
+112695,Sonstiges,16,Sie parkten bei zulässigem Gehwegparken (Zeichen 315) in der Einbahnstraße nicht auf dem Gehweg und behinderten +) dadurch Andere.
+141003.A,Geh- und Radweg,16,Sie hielten auf einem Geh- und Radweg (Zeichen <240/241>).
+141043,Sonstiges,16,"Sie parkten auf einem Gehweg, der durch Parkflächenmarkierung zum Gehwegparken freigegeben war, obwohl Ihr Fahrzeug mehr als 2,8 t zulässige Gesamtmasse hat, und behinderten +) dadurch Andere."
+141064,Sonstiges,16,"Sie parkten länger als 3 Stunden in einem Verkehrsbereich, der durch Zeichen <250/251/253/255/260> gesperrt war."
+141294,Fußgängerüberweg,16,Sie parkten länger als 1 Stunde auf einem Fußgängerüberweg.
+0,Code nicht im Katalog,15,
+112428,Sonstiges,15,Sie parkten im Fahrraum von Schienenfahrzeugen.
+113162,Parkschein,15,Sie überschritten <an einer nicht funktionsfähigen Parkuhr/im Bereich eines nicht funktionsfähigen Parkscheinautomaten> bei Verwendung einer Parkscheibe (Bild 318) die zulässige Höchstparkdauer - länger als 1 Stunde.
+113282,Sonstiges,15,Sie überschritten bei Zeichen <314/315> mit Zusatzzeichen die zulässige Höchstparkdauer - länger als 1 Stunde.
+130106,Sonstiges,15,Sie verursachten bei der Benutzung des Fahrzeuges vermeidbare Abgasbelästigungen.
+137013,Sonstiges,15,"Sie parkten näher als 10 Meter vor einem Lichtzeichen und verdeckten dieses, wodurch Andere behindert +) wurden."
+141023,Radweg,15,"Sie parkten auf einer Fahrradstraße (Zeichen 244.1, 244.2) und behinderten +) dadurch Andere."
+922021,Code nicht im Katalog,15,
+937721,Code nicht im Katalog,15,
+942721,Code nicht im Katalog,15,
+112104.B,Sonstiges,14,Sie parkten länger als 1 Stunde an einer <engen/unübersichtlichen> Straßenstelle.
+141123,Haltverbot,14,Sie hielten innerhalb einer Grenzmarkierung (Zeichen 299) für ein Haltverbot im Bereich eines Bussonderfahrstreifens (Zeichen 245).
+141362,Sonstiges,14,Sie parkten näher als 10 Meter vor einem <Andreaskreuz (Zeichen 201)/ Zeichen 205 (Vorfahrt gewähren.)/Zeichen 206 (Halt. Vorfahrt gewähren.)> und verdeckten dieses.
+928421,Code nicht im Katalog,14,
+943421,Code nicht im Katalog,14,
+112043.B,Sonstiges,13,Sie parkten verbotswidrig auf <der linken Fahrbahnseite/dem linken Seitenstreifen> und behinderten +) dadurch Andere.
+112606,Sonstiges,13,"Sie parkten im Bereich einer scharfen Kurve. Die Verkehrsfläche im Kurvenbereich war dadurch so stark eingeengt, dass eine Durchfahrt für Rettungsfahrzeuge im Einsatz nicht mehr gewährleistet war."
+113163,Parkschein,13,Sie überschritten <an einer nicht funktionsfähigen Parkuhr/im Bereich eines nicht funktionsfähigen Parkscheinautomaten> bei Verwendung einer Parkscheibe (Bild 318) die zulässige Höchstparkdauer - länger als 2 Stunden.
+113283,Sonstiges,13,Sie überschritten bei Zeichen <314/315> mit Zusatzzeichen die zulässige Höchstparkdauer - länger als 2 Stunden.
+137012,Sonstiges,13,Sie parkten näher als 10 Meter vor einem Lichtzeichen und verdeckten dieses.
+141062.D,Sonstiges,13,"Sie parkten in einem Verkehrsbereich, der durch Zeichen <250/251/253/255/260> gesperrt war."
+921421,Code nicht im Katalog,13,
+943721,Code nicht im Katalog,13,
+112121,Sonstiges,12,Sie hielten verbotswidrig auf einem Einfädelungsstreifen bzw. auf einem Ausfädelungsstreifen und behinderten +) dadurch Andere.
+141865,Sonstiges,12,"Sie parkten in einem Verkehrsbereich, der durch Zeichen <250/251/253/255/260> gesperrt war und behinderten +) dadurch Andere."
+808600.A,Sonstiges,12,Sie setzten das Fahrzeug mit Wechselkennzeichen <ohne das/mit unvollständigem> Kennzeichen auf einer öffentlichen Straße in Betrieb.
+808606.A,Sonstiges,12,Sie stellten das Fahrzeug mit Wechselkennzeichen <ohne das/mit unvollständigem> Kennzeichen auf einer öffentlichen Straße ab.
+911221,Code nicht im Katalog,12,
+112612,Feuerwehrzufahrt,11,Sie parkten vor oder in einer amtlich gekennzeichneten Feuerwehrzufahrt und behinderten +) dadurch ein Rettungsfahrzeug im Einsatz.
+141415.B,Sonstiges,11,"Sie parkten länger als 3 Stunden, obwohl zwischen Ihrem Fahrzeug und der Fahrstreifenbegrenzung (Zeichen <295/296>) ein Abstand von weniger als 3 Metern verblieb, und behinderten +) dadurch Andere."
+142233,Sonstiges,11,"Sie parkten auf dem Gehweg, auf dem das Parken durch Zeichen 315 zugelassen war, über die auf dem Zusatzzeichen angegebene Zeit hinaus und behinderten +) dadurch Andere."
+112045.A,Sonstiges,10,Sie parkten länger als 1 Stunde verbotswidrig auf <der linken Fahrbahnseite/dem linken Seitenstreifen> und behinderten +) dadurch Andere.
+112305,Sonstiges,10,Sie parkten länger als 3 Stunden auf einer schmalen Fahrbahn gegenüber einer Grundstücksein- bzw. -ausfahrt und behinderten +) dadurch Andere.
+113281,Sonstiges,10,Sie überschritten bei Zeichen <314/315> mit Zusatzzeichen die zulässige Höchstparkdauer - länger als 30 Minuten.
+141063,Sonstiges,10,"Sie parkten in einem Verkehrsbereich, der durch Zeichen <250/251/253/255/260> gesperrt war und behinderten +) dadurch Andere."
+141414.B,Sonstiges,10,"Sie parkten länger als 3 Stunden, obwohl zwischen Ihrem Fahrzeug und der Fahrstreifenbegrenzung (Zeichen <295/296>) ein Abstand von weniger als 3 Metern verblieb."
+912612,Code nicht im Katalog,10,
+946221,Code nicht im Katalog,10,
+101112,Sonstiges,9,Sie gefährdeten +) durch Außer-Acht-Lassen der im Straßenverkehr erforderlichen Sorgfalt Andere.
+112111,Sonstiges,9,Sie hielten im Bereich einer scharfen Kurve und behinderten +) dadurch den fließenden Verkehr.
+112397,Sonstiges,9,"Sie parkten Ihren Kraftfahrzeuganhänger mit einer zulässigen Gesamtmasse von mehr als 2 t regelmäßig in einem besonderen Gebiet *), obwohl dies für diese Zeit verboten war."
+112688,Sonstiges,9,Sie parkten bei zulässigem Gehwegparken (Zeichen 315) nicht auf dem rechten Gehweg und gefährdeten +) dadurch Andere.
+141030,Sonstiges,9,Sie hielten auf einem Reitweg (Zeichen 238).
+141051,Feuerwehrzufahrt,9,Sie hielten verbotswidrig im Bereich <einer Feuerwehranfahrtszone/ einer Feuerwehrzufahrt/eines Rettungsweges> (Zeichen 283 mit Zusatzzeichen) und behinderten +) dadurch ein Rettungsfahrzeug im Einsatz.
+141181.A,Sonstiges,9,Sie beachteten als Kraftfahrzeugführer nicht das bestehende Verkehrsverbot (Zeichen <262/263/264/265/266>).
+141434,Sonstiges,9,Sie parkten verbotswidrig länger als 1 Stunde innerhalb des Kreisverkehrs (Zeichen 215) auf der Fahrbahn.
+142505,Code nicht im Katalog,9,
+922621,Code nicht im Katalog,9,
+936321,Code nicht im Katalog,9,
+112268,Radweg,8,"Sie parkten länger als 3 Stunden weniger als 8 Meter vor der <Kreuzung/Einmündung>, obwohl in Fahrtrichtung rechts neben der Fahrbahn ein Radweg baulich angelegt ist."
+141335,Sonstiges,8,Sie parkten länger als 1 Stunde links von einer Fahrbahnbegrenzung (Zeichen 295) und behinderten +) dadurch Andere.
+141822,Taxistand und Busspur,8,Sie parkten länger als 3 Stunden in einem Abstand von weniger als 15 Metern von einem Haltestellenschild (Zeichen 224) und behinderten +) dadurch Andere.
+141848,Sonstiges,8,Sie parkten länger als 3 Stunden innerhalb einer Grenzmarkierung (Zeichen 299) für ein Parkverbot im Bereich <einer Haltestelle (Zeichen 224)/eines Bussonderfahrstreifens (Zeichen 245)>. Es kam zum Unfall.
+112211,Feuerwehrzufahrt,7,Sie hielten vor oder in einer amtlich gekennzeichneten Feuerwehrzufahrt und behinderten +) dadurch ein Rettungsfahrzeug im Einsatz.
+141351,Haltverbot,7,Sie hielten innerhalb einer Grenzmarkierung (Zeichen 299) für ein Haltverbot und behinderten +) dadurch Andere.
+141425,Sonstiges,7,Sie parkten länger als 3 Stunden innerhalb einer Grenzmarkierung (Zeichen 299) für ein Parkverbot und behinderten +) dadurch Andere.
+142074,Code nicht im Katalog,7,
+142232,Sonstiges,7,"Sie parkten auf dem Gehweg, auf dem das Parken durch Zeichen 315 zugelassen war, über die auf dem Zusatzzeichen angegebene Zeit hinaus."
+142254.B,Bewohnerparkplatz,7,"Sie parkten länger als 3 Stunden auf einem Sonderparkplatz für Bewohner (Zeichen <314/315>) mit Zusatzzeichen für ""Bewohner mit besonderem Parkausweis"". Ein besonderer Parkausweis lag nicht gut lesbar aus."
+2,Code nicht im Katalog,7,
+4,Code nicht im Katalog,7,
+916121,Code nicht im Katalog,7,
+141021,Radweg,6,"Sie hielten auf einer Fahrradstraße (Zeichen 244.1, 244.2) und behinderten +) dadurch Andere."
+141025,Radweg,6,"Sie parkten länger als 1 Stunde auf einer Fahrradstraße (Zeichen 244.1, 244.2) und behinderten +) dadurch Andere."
+141029,Sonstiges,6,Sie parkten länger als 3 Stunden innerhalb einer Grenzmarkierung (Zeichen 299) für ein Parkverbot und behinderten +) dadurch Andere.
+911721,Code nicht im Katalog,6,
+941200,Code nicht im Katalog,6,
+112105.B,Sonstiges,5,Sie parkten länger als 1 Stunde an einer <engen/unübersichtlichen> Straßenstelle und behinderten +) dadurch den fließenden Verkehr.
+112285,Sonstiges,5,Sie parkten länger als 3 Stunden verbotswidrig und verhinderten dadurch die Benutzung gekennzeichneter Parkflächen und behinderten +) dadurch Andere.
+112427,Sonstiges,5,Sie hielten im Fahrraum von Schienenfahrzeugen und behinderten +) dadurch Andere.
+12,Code nicht im Katalog,5,
+141063.A,Sonstiges,5,"Sie parkten in einem Verkehrsbereich, der durch Zeichen <250/251/253/255/260> gesperrt war und behinderten +) dadurch Andere."
+141355,Haltverbot,5,Sie parkten länger als 1 Stunde innerhalb einer Grenzmarkierung (Zeichen 299) für ein Haltverbot und behinderten +) dadurch Andere.
+220,Code nicht im Katalog,5,
+913221,Code nicht im Katalog,5,
+914921,Code nicht im Katalog,5,
+932521,Code nicht im Katalog,5,
+112020,Sonstiges,4,Sie parkten vorschriftswidrig auf dem Seitenstreifen.
+113350,Parkschein,4,"Sie parkten im Bereich einer Parkraumbewirtschaftungszone (Zeichen 314.1, 314.2), ohne die Parkscheibe (Bild 318) richtig eingestellt zu haben."
+1141322,Code nicht im Katalog,4,
+11454,Code nicht im Katalog,4,
+141045,Sonstiges,4,"Sie parkten länger als 1 Stunde auf einem Gehweg, der durch Parkflächenmarkierung zum Gehwegparken freigegeben war, obwohl Ihr Fahrzeug mehr als 2,8 t zulässige Gesamtmasse hat, und behinderten +) dadurch Andere."
+141051.A,Feuerwehrzufahrt,4,Sie hielten verbotswidrig im Bereich <einer Feuerwehranfahrtszone/ einer Feuerwehrzufahrt/eines Rettungsweges> (Zeichen 283 mit Zusatzzeichen) und behinderten +) dadurch ein Rettungsfahrzeug im Einsatz.
+141331,Sonstiges,4,Sie hielten links von einer Fahrbahnbegrenzung (Zeichen 295) und behinderten +) dadurch Andere.
+141832,Sonstiges,4,Sie parkten länger als 3 Stunden auf einem Bussonderfahrstreifen (Zeichen 245) und behinderten +) dadurch Andere.
+141843,Sonstiges,4,Sie parkten innerhalb einer Grenzmarkierung (Zeichen 299) für ein Parkverbot im Bereich <einer Haltestelle (Zeichen 224)/eines Bussonderfahrstreifens (Zeichen 245)> und gefährdeten +) dadurch Andere.
+142243,Sonstiges,4,Sie parkten außerhalb einer geschlossenen Ortschaft auf einer Vorfahrtsstraße (Zeichen 306) und behinderten +) dadurch Andere.
+32,Code nicht im Katalog,4,
+808600,Sonstiges,4,Sie setzten das Fahrzeug mit Wechselkennzeichen <ohne das/mit unvollständigem> Kennzeichen auf einer öffentlichen Straße in Betrieb.
+9,Code nicht im Katalog,4,
+916621,Code nicht im Katalog,4,
+923221,Code nicht im Katalog,4,
+937621,Code nicht im Katalog,4,
+1,Code nicht im Katalog,3,
+10,Code nicht im Katalog,3,
+112041,Sonstiges,3,Sie hielten verbotswidrig auf <der linken Fahrbahnseite/dem linken Seitenstreifen> und behinderten +) dadurch Andere.
+112100.B,Sonstiges,3,Sie hielten an einer <engen/unübersichtlichen> Straßenstelle.
+112386,Schwerbehindertenparkplatz,3,Sie parkten auf einem Sonderparkplatz für Schwerbehinderte mit außergewöhnlicher Gehbehinderung bzw. Blinde (Zeichen <314/ 315> und Zusatzzeichen mit Rollstuhlfahrersymbol). Ein besonderer Parkausweis lag nicht gut lesbar aus.
+113164,Parkschein,3,Sie überschritten <an einer nicht funktionsfähigen Parkuhr/im Bereich eines nicht funktionsfähigen Parkscheinautomaten> bei Verwendung einer Parkscheibe (Bild 318) die zulässige Höchstparkdauer - länger als 3 Stunden.
+113240,Parkschein,3,"Sie parkten im Bereich eines eingeschränkten Haltverbots für eine Zone (Zeichen 290.1, 290.2), ohne die durch Zusatzzeichen vorgeschriebene Parkscheibe (Bild 318) von außen gut lesbar im oder am Fahrzeug angebracht zu haben."
+11340,Code nicht im Katalog,3,
+122454,Code nicht im Katalog,3,
+137014,Sonstiges,3,Sie parkten länger als 1 Stunde näher als 10 Meter vor einem Lichtzeichen und verdeckten dieses.
+141050.C,Feuerwehrzufahrt,3,Sie hielten verbotswidrig im Bereich <einer Feuerwehranfahrtszone/ einer Feuerwehrzufahrt/eines Rettungsweges> (Zeichen 283 mit Zusatzzeichen).
+141163,Geh- und Radweg,3,"Sie befuhren mit einem Kraftfahrzeug den <Gehweg/gemeinsamen Geh- und Radweg/Gehweg eines getrennten Rad- und Gehwegs/Bereich einer Fußgängerzone>, obwohl dieser für Sie durch Zeichen <239/240/241/ 242.1> gesperrt war."
+141362.A,Sonstiges,3,Sie parkten näher als 10 Meter vor einem <Andreaskreuz (Zeichen 201)/ Zeichen 205 (Vorfahrt gewähren.)/Zeichen 206 (Halt. Vorfahrt gewähren.)> und verdeckten dieses.
+141364,Sonstiges,3,Sie parkten länger als 1 Stunde näher als 10 Meter vor einem <Andreaskreuz (Zeichen 201)/Zeichen 205 (Vorfahrt gewähren.) /Zeichen 206 (Halt. Vorfahrt gewähren.)> und verdeckten dieses.
+141378,Sonstiges,3,"Sie parkten in einem Verkehrsbereich, der für Sie durch Zeichen <262/263/264/265/266/267> gesperrt war."
+141443,Sonstiges,3,Sie parkten auf einem Reitweg (Zeichen 238) und behinderten +) dadurch Andere.
+141826,Sonstiges,3,Sie hielten auf einem Bussonderfahrstreifen (Zeichen 245) und gefährdeten +) dadurch Andere.
+142312,Code nicht im Katalog,3,
+151322,Code nicht im Katalog,3,
+19,Code nicht im Katalog,3,
+21,Code nicht im Katalog,3,
+2A,Code nicht im Katalog,3,
+30,Code nicht im Katalog,3,
+39,Code nicht im Katalog,3,
+8,Code nicht im Katalog,3,
+913721,Code nicht im Katalog,3,
+916721,Code nicht im Katalog,3,
+936621,Code nicht im Katalog,3,
+981002,Code nicht im Katalog,3,
+111454,Code nicht im Katalog,2,
+112154,Haltverbot,2,Sie parkten unzulässig länger als 1 Stunde im eingeschränkten Haltverbot (Zeichen 286).
+112269,Radweg,2,"Sie parkten länger als 3 Stunden weniger als 8 Meter vor der <Kreuzung/Einmündung>, obwohl in Fahrtrichtung rechts neben der Fahrbahn ein Radweg baulich angelegt ist und behinderten +) dadurch Andere."
+112389,Code nicht im Katalog,2,
+112455,Haltverbot,2,"Sie parkten länger als 1 Stunde im eingeschränkten Haltverbot (Zeichen <286/290>) mit Zusatzschild ""Bewohner mit Parkausweis frei"" und behinderten +) dadurch Andere. Ein besonderer Parkausweis lag nicht gut lesbar aus."
+112654,Code nicht im Katalog,2,
+114140,Code nicht im Katalog,2,
+137015,Sonstiges,2,"Sie parkten länger als 1 Stunde näher als 10 Meter vor einem Lichtzeichen und verdeckten dieses, wodurch Andere behindert +) wurden."
+14,Code nicht im Katalog,2,
+141064.C,Sonstiges,2,"Sie parkten länger als 3 Stunden in einem Verkehrsbereich, der durch Zeichen <250/251/253/255/260> gesperrt war."
+141181,Sonstiges,2,Sie beachteten als Kraftfahrzeugführer nicht das bestehende Verkehrsverbot (Zeichen <262/263/264/265/266>).
+141222,Sonstiges,2,"Sie überschritten die zulässige Höchstgeschwindigkeit innerhalb geschlossener Ortschaften um #D# km/h in einem Bereich für Radverkehr (Zeichen 244.1 oder 244.3 mit Zusatzzeichen, das den Fahrzeugverkehr zulässt). Zulässige Geschwindigkeit: #Z# km/h. Festgestellte Geschwindigkeit (nach Toleranzabzug): #G# km/h."
+141278,Sonstiges,2,Sie fuhren beim Wenden verbotswidrig über die Fahrstreifenbegrenzung (Zeichen <295/296>) und gefährdeten +) dadurch Andere.
+1413124,Code nicht im Katalog,2,
+141363,Sonstiges,2,"Sie parkten näher als 10 Meter vor einem <Andreaskreuz (Zeichen 201)/ Zeichen 205 (Vorfahrt gewähren.)/Zeichen 206 (Halt. Vorfahrt gewähren.)> und verdeckten dieses, wodurch Andere behindert +) wurden."
+141583,Sonstiges,2,"Sie parkten in einem Verkehrsbereich, der für Sie durch Zeichen <262/263/264/265/266/267> gesperrt war und behinderten +) dadurch Andere."
+141584,Sonstiges,2,"Sie parkten länger als 3 Stunden in einem Verkehrsbereich, der für Sie durch Zeichen <262/263/264/265/266/267> gesperrt war."
+141794,Code nicht im Katalog,2,
+17,Code nicht im Katalog,2,
+23,Code nicht im Katalog,2,
+24,Code nicht im Katalog,2,
+242312,Code nicht im Katalog,2,
+254-260,Code nicht im Katalog,2,
+3,Code nicht im Katalog,2,
+34,Code nicht im Katalog,2,
+47,Code nicht im Katalog,2,
+48,Code nicht im Katalog,2,
+62,Code nicht im Katalog,2,
+808606.B,Sonstiges,2,Sie stellten das Fahrzeug mit Wechselkennzeichen <ohne das/mit unvollständigem> Kennzeichen auf einer öffentlichen Straße ab.
+912621,Code nicht im Katalog,2,
+914821,Code nicht im Katalog,2,
+915521,Code nicht im Katalog,2,
+920721,Code nicht im Katalog,2,
+932321,Code nicht im Katalog,2,
+950821,Code nicht im Katalog,2,
+Dez 32,Code nicht im Katalog,2,
+OHNE,Code nicht im Katalog,2,
+01. Mrz,Code nicht im Katalog,1,
+05. Jul,Code nicht im Katalog,1,
+07. Sep,Code nicht im Katalog,1,
+100-102,Code nicht im Katalog,1,
+101020,Code nicht im Katalog,1,
+103,Code nicht im Katalog,1,
+104,Code nicht im Katalog,1,
+106262,Code nicht im Katalog,1,
+110,Code nicht im Katalog,1,
+1113140,Code nicht im Katalog,1,
+11140,Code nicht im Katalog,1,
+112045.B,Sonstiges,1,Sie parkten länger als 1 Stunde verbotswidrig auf <der linken Fahrbahnseite/dem linken Seitenstreifen> und behinderten +) dadurch Andere.
+112101.B,Sonstiges,1,Sie hielten an einer <engen/unübersichtlichen> Straßenstelle und behinderten +) dadurch den fließenden Verkehr.
+112142,Haltverbot,1,Sie parkten im Haltverbot (Zeichen 283).
+112162,Sonstiges,1,Sie parkten links von einer Fahrbahnbegrenzung (Zeichen 295).
+112278,Code nicht im Katalog,1,
+112342,Sonstiges,1,"Sie parkten, obwohl zwischen Ihrem Fahrzeug und der Fahrstreifenbegrenzung (Zeichen <295/296>) ein Abstand von weniger als 3 Metern verblieb."
+1123454,Code nicht im Katalog,1,
+11245,Code nicht im Katalog,1,
+112462,Code nicht im Katalog,1,
+1124654,Code nicht im Katalog,1,
+112600.B,Sonstiges,1,Sie parkten an einer <engen/unübersichtlichen> Straßenstelle. Bei der vorhandenen Restfahrbahnbreite war eine Durchfahrt für Rettungsfahrzeuge im Einsatz nicht mehr gewährleistet.
+112664,Code nicht im Katalog,1,
+112697,Sonstiges,1,Sie parkten länger als 1 Stunde bei zulässigem Gehwegparken (Zeichen 315) in der Einbahnstraße nicht auf dem Gehweg und behinderten +) dadurch Andere.
+112962,Code nicht im Katalog,1,
+1131404,Code nicht im Katalog,1,
+113300,Parkschein,1,"Sie parkten bei Zeichen <314/315>, ohne die durch Zusatzzeichen vorgeschriebene Parkscheibe (Bild 318) von außen gut lesbar im oder am Fahrzeug angebracht zu haben."
+113321,Parkschein,1,"Sie parkten bei Zeichen <314/315>, ohne die durch Zusatzzeichen vorgeschriebene Parkscheibe (Bild 318) richtig eingestellt zu haben - länger als 30 Minuten."
+113342,Parkschein,1,"Sie parkten im Bereich einer Parkraumbewirtschaftungszone (Zeichen 314.1, 314.2), ohne die durch Zusatzzeichen vorgeschriebene Parkscheibe (Bild 318) von außen gut lesbar im oder am Fahrzeug angebracht zu haben - länger als 1 Stunde."
+113344,Parkschein,1,"Sie parkten im Bereich einer Parkraumbewirtschaftungszone (Zeichen 314.1, 314.2), ohne die durch Zusatzzeichen vorgeschriebene Parkscheibe (Bild 318) von außen gut lesbar im oder am Fahrzeug angebracht zu haben - länger als 3 Stunden."
+113351,Parkschein,1,"Sie parkten im Bereich einer Parkraumbewirtschaftungszone (Zeichen 314.1, 314.2), ohne die Parkscheibe (Bild 318) richtig eingestellt zu haben - länger als 30 Minuten."
+113454,Code nicht im Katalog,1,
+114,Code nicht im Katalog,1,
+1142103,Code nicht im Katalog,1,
+114312,Code nicht im Katalog,1,
+121262,Code nicht im Katalog,1,
+130140,Code nicht im Katalog,1,
+131141,Code nicht im Katalog,1,
+137011,Sonstiges,1,"Sie hielten näher als 10 Meter vor einem Lichtzeichen und verdeckten dieses, wodurch Andere behindert +) wurden."
+14-16,Code nicht im Katalog,1,
+141,Code nicht im Katalog,1,
+141/45,Code nicht im Katalog,1,
+141063.B,Sonstiges,1,"Sie parkten in einem Verkehrsbereich, der durch Zeichen <250/251/253/255/260> gesperrt war und behinderten +) dadurch Andere."
+141063.E,Sonstiges,1,"Sie parkten in einem Verkehrsbereich, der durch Zeichen <250/251/253/255/260> gesperrt war und behinderten +) dadurch Andere."
+141100.B,Radweg,1,Sie parkten auf einem Radweg (Zeichen 237).
+141143,Sonstiges,1,Sie befolgten nicht die durch Zeichen <209/211/214> vorgeschriebene Fahrtrichtung und gefährdeten +) dadurch Andere.
+141166.E,Geh- und Radweg,1,"Sie hielten mit einem Kraftfahrzeug <auf dem Gehweg/auf dem gemeinsamen Geh- und Radweg/auf dem Gehweg eines getrennten Rad- und Gehwegs/im Bereich einer Fußgängerzone>, obwohl dieser für Sie durch Zeichen <239/240/241/242.1> gesperrt war."
+141167,Sonstiges,1,Sie beachteten mit einem Kraftfahrzeug nicht das bestehende Verkehrsverbot (Zeichen <250/251/255/260>).
+14123,Code nicht im Katalog,1,
+141360,Sonstiges,1,Sie hielten näher als 10 Meter vor einem <Andreaskreuz (Zeichen 201)/Zeichen 205 (Vorfahrt gewähren.)/Zeichen 206 (Halt. Vorfahrt gewähren.)> und verdeckten dieses.
+141361.A,Sonstiges,1,"Sie hielten näher als 10 Meter vor einem <Andreaskreuz (Zeichen 201)/Zeichen 205 (Vorfahrt gewähren.)/Zeichen 206 (Halt. Vorfahrt gewähren.)> und verdeckten dieses, wodurch Andere behindert +) wurden."
+141361.C,Sonstiges,1,"Sie hielten näher als 10 Meter vor einem <Andreaskreuz (Zeichen 201)/Zeichen 205 (Vorfahrt gewähren.)/Zeichen 206 (Halt. Vorfahrt gewähren.)> und verdeckten dieses, wodurch Andere behindert +) wurden."
+141393.A,Haltverbot,1,"Sie parkten im eingeschränkten Haltverbot <(Zeichen 286)/ (Zeichen 290.1, 290.2)> mit Zusatzzeichen ""Bewohner mit Parkausweis frei"" und behinderten +) dadurch Andere. Ein besonderer Parkausweis lag nicht gut lesbar aus."
+141410,Code nicht im Katalog,1,
+141435,Sonstiges,1,Sie parkten verbotswidrig länger als 1 Stunde innerhalb des Kreisverkehrs (Zeichen 215) auf der Fahrbahn und behinderten +) dadurch Andere.
+141527,Radweg,1,"Sie parkten länger als 1 Stunde auf einer Fahrradstraße (Zeichen 244.1, 244.2) und behinderten +) dadurch Andere."
+141622,Haltverbot,1,Sie hielten innerhalb einer Grenzmarkierung (Zeichen 299) für ein Haltverbot im Bereich eines Bussonderfahrstreifens (Zeichen 245) und behinderten +) dadurch Andere.
+141623,Haltverbot,1,Sie hielten innerhalb einer Grenzmarkierung (Zeichen 299) für ein Haltverbot im Bereich eines Bussonderfahrstreifens (Zeichen 245) und gefährdeten +) dadurch Andere.
+141624,Haltverbot,1,Sie hielten innerhalb einer Grenzmarkierung (Zeichen 299) für ein Haltverbot im Bereich eines Bussonderfahrstreifens (Zeichen 245). Es kam zum Unfall.
+141784,Code nicht im Katalog,1,
+141831,Sonstiges,1,Sie parkten länger als 3 Stunden auf einem Bussonderfahrstreifen (Zeichen 245).
+141846,Sonstiges,1,Sie parkten länger als 3 Stunden innerhalb einer Grenzmarkierung (Zeichen 299) für ein Parkverbot im Bereich <einer Haltestelle (Zeichen 224)/eines Bussonderfahrstreifens (Zeichen 245)> und behinderten +) dadurch Andere.
+141849,Code nicht im Katalog,1,
+142,Code nicht im Katalog,1,
+142205,Sonstiges,1,"Sie parkten bei Zeichen 315 länger als 3 Stunden auf dem Gehweg, obwohl dies durch Zusatzzeichen *) für Sie verboten war, und behinderten +) dadurch Andere."
+142255.B,Bewohnerparkplatz,1,"Sie parkten länger als 3 Stunden auf einem Sonderparkplatz für Bewohner (Zeichen <314/315>) mit Zusatzzeichen für ""Bewohner mit besonderem Parkausweis"" und behinderten +) dadurch Andere. Ein besonderer Parkausweis lag nicht gut lesbar aus."
+14227,Code nicht im Katalog,1,
+1422780,Code nicht im Katalog,1,
+1422784,Code nicht im Katalog,1,
+142286,Code nicht im Katalog,1,
+142322,Code nicht im Katalog,1,
+142373,Code nicht im Katalog,1,
+142413,Code nicht im Katalog,1,
+142484,Code nicht im Katalog,1,
+14322,Code nicht im Katalog,1,
+143322,Code nicht im Katalog,1,
+15,Code nicht im Katalog,1,
+15-17,Code nicht im Katalog,1,
+151312,Code nicht im Katalog,1,
+16-18,Code nicht im Katalog,1,
+17-19,Code nicht im Katalog,1,
+182-186,Code nicht im Katalog,1,
+183,Code nicht im Katalog,1,
+1A,Code nicht im Katalog,1,
+20,Code nicht im Katalog,1,
+212454,Code nicht im Katalog,1,
+216,Code nicht im Katalog,1,
+218,Code nicht im Katalog,1,
+22,Code nicht im Katalog,1,
+22/24,Code nicht im Katalog,1,
+222,Code nicht im Katalog,1,
+236,Code nicht im Katalog,1,
+248,Code nicht im Katalog,1,
+24A,Code nicht im Katalog,1,
+25/27,Code nicht im Katalog,1,
+26,Code nicht im Katalog,1,
+266,Code nicht im Katalog,1,
+29,Code nicht im Katalog,1,
+29-31,Code nicht im Katalog,1,
+290,Code nicht im Katalog,1,
+32/34,Code nicht im Katalog,1,
+33,Code nicht im Katalog,1,
+357,Code nicht im Katalog,1,
+363,Code nicht im Katalog,1,
+368,Code nicht im Katalog,1,
+37,Code nicht im Katalog,1,
+380/382,Code nicht im Katalog,1,
+40,Code nicht im Katalog,1,
+40-44,Code nicht im Katalog,1,
+42,Code nicht im Katalog,1,
+42-44,Code nicht im Katalog,1,
+48-50,Code nicht im Katalog,1,
+49,Code nicht im Katalog,1,
+49-51,Code nicht im Katalog,1,
+5,Code nicht im Katalog,1,
+51,Code nicht im Katalog,1,
+529-533,Code nicht im Katalog,1,
+53,Code nicht im Katalog,1,
+55-57,Code nicht im Katalog,1,
+57,Code nicht im Katalog,1,
+57-59,Code nicht im Katalog,1,
+59,Code nicht im Katalog,1,
+61-63,Code nicht im Katalog,1,
+63,Code nicht im Katalog,1,
+7,Code nicht im Katalog,1,
+72-80,Code nicht im Katalog,1,
+76,Code nicht im Katalog,1,
+77,Code nicht im Katalog,1,
+80A,Code nicht im Katalog,1,
+85-87,Code nicht im Katalog,1,
+87-89,Code nicht im Katalog,1,
+901321,Code nicht im Katalog,1,
+910312,Code nicht im Katalog,1,
+912,Code nicht im Katalog,1,
+914321,Code nicht im Katalog,1,
+917721,Code nicht im Katalog,1,
+919321,Code nicht im Katalog,1,
+921321,Code nicht im Katalog,1,
+921521,Code nicht im Katalog,1,
+923121,Code nicht im Katalog,1,
+924421,Code nicht im Katalog,1,
+929521,Code nicht im Katalog,1,
+929621,Code nicht im Katalog,1,
+935321,Code nicht im Katalog,1,
+94,Code nicht im Katalog,1,
+941400,Code nicht im Katalog,1,
+942505,Code nicht im Katalog,1,
+942507,Code nicht im Katalog,1,
+942821,Code nicht im Katalog,1,
+945921,Code nicht im Katalog,1,
+946121,Code nicht im Katalog,1,
+946321,Code nicht im Katalog,1,
+95,Code nicht im Katalog,1,
+981003,Code nicht im Katalog,1,
+981200,Code nicht im Katalog,1,
+FUSSGÄNGERBEREICH,Code nicht im Katalog,1,
+KURVE,Code nicht im Katalog,1,
+Mai 13,Code nicht im Katalog,1,

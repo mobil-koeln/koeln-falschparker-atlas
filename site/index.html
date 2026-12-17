@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Falschparker-Atlas Köln</title>
+<meta name="description" content="Wo, wann und wie oft in Köln auf Gehwegen und Radwegen verwarnt wird: alle Verwarnungen des Ordnungsamts seit 2015 je Stadtteil und Straße.">
+<meta property="og:title" content="Falschparker-Atlas Köln">
+<meta property="og:description" content="Verwarnungen wegen Parkens auf Geh- und Radwegen in Köln seit 2015, je Stadtteil und Straße.">
+<meta property="og:image" content="https://raw.githubusercontent.com/mobil-koeln/koeln-falschparker-atlas/main/docs/social.png">
+<meta name="theme-color" content="#161B22">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha384-sHL9NAb7lN7rfvG5lfHpm643Xkcjzp4jFvuavGOndn6pjVqS6ny56CAt3nsEVT4H" crossorigin="anonymous">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <div id="map" role="region" aria-label="Karte der Verwarnungen in Köln"></div>
+  <aside id="panel">
+    <header>
+      <h1><span class="bar"></span>Falschparker-Atlas <em>Köln</em></h1>
+      <p class="lead">Verwarnungen des Kölner Ordnungsamts seit 2015, je Stadtteil und Straße.</p>
+    </header>
+
+    <section class="controls">
+      <div class="label">Was</div>
+      <div class="seg" id="arten" role="group" aria-label="Art der Verwarnung">
+        <button data-art="fokus">Geh- und Radwege</button>
+        <button data-art="gehweg">Gehweg</button>
+        <button data-art="radweg">Radweg</button>
+        <button data-art="alle">Alle</button>
+      </div>
+      <div class="label">Jahr <strong id="jahr-label"></strong></div>
+      <input type="range" id="jahr" aria-label="Jahr">
+      <div class="layers">
+        <label><input type="checkbox" id="show-teile" checked> Stadtteile</label>
+        <label><input type="checkbox" id="show-strassen" checked> Straßen</label>
+      </div>
+    </section>
+
+    <section class="hero">
+      <div class="big" id="summe"></div>
+      <div class="sub" id="summe-label"></div>
+      <div class="delta" id="delta"></div>
+      <div class="years" id="years" aria-label="Verwarnungen je Jahr"></div>
+    </section>
+
+    <section>
+      <h2>Straßen mit den meisten Verwarnungen</h2>
+      <ol id="top"></ol>
+    </section>
+
+    <section class="note">
+      <p><strong>Verwarnungen zeigen Kontrollen, nicht das Falschparken selbst.</strong> Wo oft kontrolliert wird,
+        entstehen viele Verwarnungen.</p>
+      <p>„Geh- und Radwege“: Parken oder Halten auf Gehweg, Radweg, Radfahr- oder Schutzstreifen oder gemeinsamem Geh- und
+        Radweg. Kreise: Straßen, Fläche nach Anzahl. Stand der Daten: <span id="stand"></span>.</p>
+      <p>Daten: Stadt Köln, Amt für öffentliche Ordnung (Datenlizenz Deutschland). Auswertung, Methodik und CSV:
+        <a href="https://github.com/mobil-koeln/koeln-falschparker-atlas">github.com/mobil-koeln/koeln-falschparker-atlas</a>.
+        Ein Projekt von <a href="https://github.com/mobil-koeln">mobil.koeln</a>, nicht der Stadt Köln.</p>
+    </section>
+  </aside>
+</main>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha384-cxOPjt7s7Iz04uaHJceBmS+qpjv2JkIHNVcuOrM+YHwZOmJGBXI00mdUXEq65HTH" crossorigin="anonymous"></script>
+<script src="app.js"></script>
+</body>
+</html>

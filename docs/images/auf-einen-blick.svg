@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="236" viewBox="0 0 800 236" role="img" aria-label="Falschparker · Köln: Verwarnungen 2025 794.222, auf Geh- und Radwegen 84.597, Geh- und Radwege ggü. 2024 +23 %, alle Verwarnungen ggü. 2015 −18 %">
+<rect x="0.5" y="0.5" width="799" height="235" rx="14" fill="#161B22" stroke="#30363D"/>
+<rect x="24" y="21" width="4" height="17" rx="2" fill="#E2001A"/>
+<text x="36.0" y="35.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="1.4">FALSCHPARKER · KÖLN</text>
+<text x="776.0" y="35.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#9AA4B2" text-anchor="end" letter-spacing="1.1">STAND 29. APRIL 2026</text>
+<text x="24.0" y="90.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="800" fill="#FFFFFF" text-anchor="start" letter-spacing="0.0">794.222</text>
+<text x="24.0" y="110.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#9AA4B2" text-anchor="start" letter-spacing="0.0">Verwarnungen 2025</text>
+<text x="212.0" y="90.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="800" fill="#FFFFFF" text-anchor="start" letter-spacing="0.0">84.597</text>
+<text x="212.0" y="110.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#9AA4B2" text-anchor="start" letter-spacing="0.0">auf Geh- und Radwegen</text>
+<line x1="198.0" x2="198.0" y1="60" y2="114" stroke="#2A3038"/>
+<text x="400.0" y="90.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="800" fill="#FFFFFF" text-anchor="start" letter-spacing="0.0">+23 %</text>
+<text x="400.0" y="110.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#9AA4B2" text-anchor="start" letter-spacing="0.0">Geh- und Radwege ggü. 2024</text>
+<line x1="386.0" x2="386.0" y1="60" y2="114" stroke="#2A3038"/>
+<text x="588.0" y="90.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="800" fill="#FFFFFF" text-anchor="start" letter-spacing="0.0">−18 %</text>
+<text x="588.0" y="110.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#9AA4B2" text-anchor="start" letter-spacing="0.0">alle Verwarnungen ggü. 2015</text>
+<line x1="574.0" x2="574.0" y1="60" y2="114" stroke="#2A3038"/>
+<clipPath id="streifen"><rect x="24" y="138" width="752" height="30" rx="7"/></clipPath>
+<g clip-path="url(#streifen)">
+<rect x="24.0" y="138" width="259.9" height="30" fill="#AEB7C2"/>
+<rect x="286.9" y="138" width="208.8" height="30" fill="#C9D1D9"/>
+<rect x="498.7" y="138" width="79.1" height="30" fill="#E2001A"/>
+<rect x="580.8" y="138" width="195.2" height="30" fill="#6E7681"/>
+</g>
+<text x="154.0" y="158.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#161B22" text-anchor="middle" letter-spacing="0.0">Parkschein</text>
+<text x="391.3" y="158.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#161B22" text-anchor="middle" letter-spacing="0.0">Haltverbot</text>
+<text x="538.3" y="158.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.0">Geh/Rad</text>
+<text x="678.4" y="158.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.0">Übrige</text>
+<text x="24.0" y="212.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#C9D1D9" text-anchor="start" letter-spacing="0.0">Meiste auf Geh- und Radwegen: Vogelsanger Str. (3.743)</text>
+<text x="776.0" y="212.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#9AA4B2" text-anchor="end" letter-spacing="0.0">2015–2025 · 8.079.697 Verwarnungen</text>
+</svg>

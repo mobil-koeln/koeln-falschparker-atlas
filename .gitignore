@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+# Rohdaten der Stadt (rund 550 MB) und Zwischenstände: nur lokal, nie im Repo
+.cache/
+
+# Build, Umgebung, Editor
+dist/
+*.egg-info/
+.env
+.env.*
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+*.log

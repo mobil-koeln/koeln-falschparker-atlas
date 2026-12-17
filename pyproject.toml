@@ -1,0 +1,27 @@
+[project]
+name = "koeln-falschparker"
+version = "0.1.0"
+description = "Offenes Datenprodukt zu Verwarnungen wegen Falschparkens in Köln, 2015 bis heute"
+requires-python = ">=3.13"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "pandas>=3.1.2",
+    "requests>=2.34.2",
+    "shapely>=2.2.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[project.scripts]
+falschparker = "koeln_falschparker.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "tests"]

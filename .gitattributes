@@ -1,0 +1,16 @@
+# Zeilenenden vereinheitlichen
+* text=auto eol=lf
+
+# Binärdateien
+*.png binary
+*.gz binary
+
+# Erzeugte Daten: im Diff eingeklappt, nicht in der Sprachstatistik
+data/** linguist-generated
+site/data/** linguist-generated
+docs/** linguist-documentation
+
+# Nicht in `git archive`
+.github/ export-ignore
+.gitattributes export-ignore
+.gitignore export-ignore
