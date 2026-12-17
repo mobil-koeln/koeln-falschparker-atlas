@@ -77,11 +77,13 @@ class Zahlen:
 
     def top_streets(self, year: int, n: int = 15) -> pd.DataFrame:
         s = self.strassen[(self.strassen["jahr"] == year) & (self.strassen["fokus"] > 0)]
-        return s.nlargest(n, ["fokus", "gesamt"])
+        return s.sort_values(["fokus", "gesamt", "strasse"], ascending=[False, False, True]).head(n)
 
     def fokus_by_district(self, year: int) -> pd.Series:
         t = self.teile[(self.teile["jahr"] == year) & self.teile["kategorie"].isin(FOKUS)]
-        return t.groupby(["stadtteil", "name"])["verwarnungen"].sum().sort_values(ascending=False)
+        s = t.groupby(["stadtteil", "name"])["verwarnungen"].sum().reset_index()
+        s = s.sort_values(["verwarnungen", "name"], ascending=[False, True])  # gleiche Zahl: nach Name, stabil
+        return s.set_index(["stadtteil", "name"])["verwarnungen"]
 
 
 def build_charts(z: Zahlen, meta: str) -> None:
