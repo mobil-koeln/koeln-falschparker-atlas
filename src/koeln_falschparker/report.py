@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import hashlib
 import json
 import re
 from urllib.parse import quote
@@ -182,6 +183,18 @@ def site_data(z: Zahlen) -> None:
     (out / "strassen.json").write_text(json.dumps(meta, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
 
+def bust_cache() -> None:
+    """Hängt an app.js und style.css in site/index.html eine Prüfsumme an. GitHub Pages lässt Browser Dateien
+    zehn Minuten zwischenspeichern; ohne neue Adresse liefe sonst neues HTML mit altem Skript."""
+    site = root() / "site"
+    index = site / "index.html"
+    if not index.exists():
+        return
+    v = hashlib.sha256(b"".join((site / f).read_bytes() for f in ("app.js", "style.css"))).hexdigest()[:8]
+    text = re.sub(r'(href="style\.css|src="app\.js)(\?v=\w+)?"', rf'\1?v={v}"', index.read_text(encoding="utf-8"))
+    index.write_text(text, encoding="utf-8")
+
+
 def readme_blocks(z: Zahlen) -> dict[str, str]:
     y, first, prev = z.y, z.first, z.prev
     blocks = {}
@@ -227,6 +240,7 @@ def build() -> None:
     meta = f"Stand {stand()}"
     build_charts(z, meta)
     site_data(z)
+    bust_cache()
     readme = root() / "README.md"
     text = readme.read_text(encoding="utf-8")
     for name, body in readme_blocks(z).items():

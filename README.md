@@ -118,8 +118,8 @@ Im Jahr **2025** hat die Stadt Köln **794.222 Verwarnungen** erfasst, **84.597*
 | 45 | Merkenich | 231 | 32,6 % | 164 |
 | 46 | Widdersdorf | 230 | 26,4 % | 99 |
 | 47 | Raderberg | 219 | 16,9 % | 87 |
-| 48 | Wahn | 218 | 20,0 % | 165 |
-| 49 | Mauenheim | 218 | 19,7 % | 158 |
+| 48 | Mauenheim | 218 | 19,7 % | 158 |
+| 49 | Wahn | 218 | 20,0 % | 165 |
 | 50 | Raderthal | 213 | 25,9 % | 110 |
 | 51 | Merheim | 201 | 8,4 % | 134 |
 | 52 | Wahnheide | 195 | 18,7 % | 69 |

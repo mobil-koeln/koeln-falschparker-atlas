@@ -55,3 +55,17 @@ def test_report_writes_readme_charts_and_site(world):
 def test_replace_block_requires_marker():
     assert report.replace_block("a<!-- generated:x -->old<!-- /generated:x -->b", "x", "neu") == \
         "a<!-- generated:x -->\nneu\n<!-- /generated:x -->b"
+
+
+def test_bust_cache_versions_assets(world):
+    site = world / "site"
+    site.mkdir()
+    (site / "app.js").write_text("let a = 1;", encoding="utf-8")
+    (site / "style.css").write_text("body {}", encoding="utf-8")
+    (site / "index.html").write_text('<link href="style.css?v=old"><script src="app.js"></script>', encoding="utf-8")
+    report.bust_cache()
+    first = (site / "index.html").read_text(encoding="utf-8")
+    assert "style.css?v=old" not in first and 'src="app.js?v=' in first
+    (site / "app.js").write_text("let a = 2;", encoding="utf-8")
+    report.bust_cache()
+    assert (site / "index.html").read_text(encoding="utf-8") != first
