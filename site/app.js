@@ -15,17 +15,18 @@ const ramp = (t) => {
   return "rgb(" + BASE.map((b, i) => Math.round(b + (ROT[i] - b) * t)).join(",") + ")";
 };
 
-const state = { art: "alle", jahr: null };
+const state = { art: "alle", jahr: null, ansicht: "karte" };
 let meta, teile, strassen, map, teileLayer, strassenLayer, markers = [];
 
 function readHash() {
   const p = new URLSearchParams(location.hash.slice(1));
   if (ARTEN[p.get("art")]) state.art = p.get("art");
+  if (p.get("ansicht") === "satellit") state.ansicht = "satellit";
   const j = +p.get("jahr");
   if (meta.jahre.includes(j)) state.jahr = j;
 }
 function writeHash() {
-  history.replaceState(null, "", "#jahr=" + state.jahr + "&art=" + state.art);
+  history.replaceState(null, "", "#jahr=" + state.jahr + "&art=" + state.art + (state.ansicht === "satellit" ? "&ansicht=satellit" : ""));
 }
 const yi = () => meta.jahre.indexOf(state.jahr);
 
@@ -52,6 +53,7 @@ function render() {
   document.getElementById("jahr-label").textContent = state.jahr;
   document.getElementById("jahr").value = state.jahr;
   document.querySelectorAll("#arten button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.art === state.art));
+  document.querySelectorAll(".basemap button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.ansicht === state.ansicht));
 
   const summen = meta.summe.map(f);
   document.getElementById("summe").textContent = fmt.format(summen[i]);
@@ -79,7 +81,7 @@ function render() {
   const tmax = Math.max(...teile.features.map((t) => f(t.properties.w[i])), 1);
   teileLayer.eachLayer((l) => {
     const v = f(l.feature.properties.w[i]);
-    l.setStyle({ fillColor: v ? ramp(Math.sqrt(v / tmax)) : "#2A3038", fillOpacity: 0.62, color: "#4A525C", weight: 0.8 });
+    l.setStyle({ fillColor: v ? ramp(Math.sqrt(v / tmax)) : "#2A3038", fillOpacity: state.ansicht === "satellit" ? 0.35 : 0.62, color: "#4A525C", weight: 0.8 });
     l.setTooltipContent(`<b>${esc(l.feature.properties.name)}</b><br>${fmt.format(v)} ${esc(ARTEN[state.art].label)} ${state.jahr}`);
   });
 
@@ -123,11 +125,40 @@ async function main() {
 
   map = L.map("map", { zoomControl: true, preferCanvas: true }).setView([50.94, 6.96], 11);
   map.attributionControl.setPrefix('<a href="https://leafletjs.com">Leaflet</a>');
-  // OpenStreetMap-Kacheln, per CSS abgedunkelt (siehe .tiles in style.css).
-  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
-    maxZoom: 19, className: "tiles",
-    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>-Mitwirkende · Daten: Stadt Köln',
-  }).addTo(map);
+  // Karte: OpenStreetMap-Kacheln, per CSS abgedunkelt (siehe .tiles in style.css).
+  // Satellit: Digitale Orthophotos von Geobasis NRW (WMS, Datenlizenz Deutschland – Zero).
+  const ansichten = {
+    karte: L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      maxZoom: 19, className: "tiles",
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>-Mitwirkende · Daten: Stadt Köln',
+    }),
+    satellit: L.tileLayer.wms("https://www.wms.nrw.de/geobasis/wms_nw_dop", {
+      layers: "nw_dop_rgb", format: "image/jpeg", version: "1.3.0", maxZoom: 19,
+      attribution: 'Luftbild &copy; <a href="https://www.bezreg-koeln.nrw.de/geobasis-nrw">Geobasis NRW</a> · Daten: Stadt Köln',
+    }),
+  };
+  ansichten[state.ansicht].addTo(map);
+  const umschalter = L.control({ position: "topright" });
+  umschalter.onAdd = () => {
+    const d = L.DomUtil.create("div", "seg basemap");
+    d.setAttribute("role", "group");
+    d.setAttribute("aria-label", "Kartenansicht");
+    for (const [key, label] of [["karte", "Karte"], ["satellit", "Satellit"]]) {
+      const b = L.DomUtil.create("button", "", d);
+      b.textContent = label;
+      b.dataset.ansicht = key;
+      b.onclick = () => {
+        if (state.ansicht === key) return;
+        map.removeLayer(ansichten[state.ansicht]);
+        state.ansicht = key;
+        ansichten[key].addTo(map).bringToBack();
+        update();
+      };
+    }
+    L.DomEvent.disableClickPropagation(d);
+    return d;
+  };
+  umschalter.addTo(map);
   teileLayer = L.geoJSON(teile, {
     onEachFeature: (feat, l) => {
       l.bindTooltip("", { sticky: true });

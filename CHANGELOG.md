@@ -12,5 +12,5 @@ Das Format folgt [Keep a Changelog](https://keepachangelog.com/de/1.1.0/).
   dem Adressverzeichnis der Stadt
 - Tabellen in `data/`: je Jahr, Monat, Kategorie, Stadtteil, Straße, Wochentag und Stunde
 - README mit Übersicht, Karte, Straßen, Uhrzeiten, Verlauf und Kategorien
-- Interaktive Karte mit Leaflet als GitHub Pages
+- Interaktive Karte mit Leaflet als GitHub Pages, umschaltbar zwischen Karte und Luftbild (Geobasis NRW)
 - Monatliche Prüfung auf neue Daten, Community-Dateien, Issue-Vorlagen und Dependabot

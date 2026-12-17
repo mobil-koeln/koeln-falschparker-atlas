@@ -58,6 +58,8 @@ a { color: #58A6FF; }
 .pop svg { display: block; margin-top: 8px; }
 .leaflet-control-attribution { background: rgba(22,27,34,.8) !important; color: var(--muted) !important; }
 .leaflet-control-attribution a { color: var(--text2) !important; }
+.basemap { background: rgba(22,27,34,.9); border: 1px solid var(--border); border-radius: 999px; padding: 4px; gap: 4px; }
+.basemap button { padding: 5px 12px; }
 .legend { background: rgba(22,27,34,.9); border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px;
   font-size: 12px; color: var(--muted); }
 .legend .ramp { display: flex; margin: 4px 0; }

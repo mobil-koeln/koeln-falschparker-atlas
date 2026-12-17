@@ -333,7 +333,8 @@ Fehler gefunden oder eine Idee? Siehe [CONTRIBUTING.md](CONTRIBUTING.md). Hilfe 
 * **Tatbestände:** Bundeseinheitlicher Tatbestandskatalog, Kraftfahrt-Bundesamt.
 * **Adressen und Stadtteile:** [Geoportal der Stadt Köln](https://geoportal.stadt-koeln.de/), Datenlizenz Deutschland –
   Zero – Version 2.0.
-* **Kartenhintergrund der Website:** © [OpenStreetMap](https://www.openstreetmap.org/copyright)-Mitwirkende.
+* **Kartenhintergrund der Website:** © [OpenStreetMap](https://www.openstreetmap.org/copyright)-Mitwirkende;
+  Luftbild: [Geobasis NRW](https://www.bezreg-koeln.nrw.de/geobasis-nrw), Datenlizenz Deutschland – Zero – Version 2.0.
 * **Abgeleitete Daten in `data/`:** Datenlizenz Deutschland – Namensnennung – Version 2.0. Quellenvermerk:
   „Stadt Köln, Amt für öffentliche Ordnung; Auswertung mobil.koeln“.
 * **Code:** MIT-Lizenz, siehe [LICENSE](LICENSE).
